@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Login | EthioLearn</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@300;400;500;600;700;800&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-surface": "#0b1c30",
+                        "tertiary": "#784b00",
+                        "on-background": "#0b1c30",
+                        "primary-fixed-dim": "#b4c5ff",
+                        "on-primary-fixed-variant": "#003ea8",
+                        "on-error-container": "#93000a",
+                        "primary": "#004ac6",
+                        "on-primary": "#ffffff",
+                        "on-secondary": "#ffffff",
+                        "inverse-on-surface": "#eaf1ff",
+                        "on-secondary-fixed-variant": "#005236",
+                        "tertiary-fixed": "#ffddb8",
+                        "inverse-surface": "#213145",
+                        "on-tertiary-fixed": "#2a1700",
+                        "on-primary-fixed": "#00174b",
+                        "surface-tint": "#0053db",
+                        "outline": "#737686",
+                        "on-tertiary-container": "#ffeedd",
+                        "surface-container-low": "#eff4ff",
+                        "on-primary-container": "#eeefff",
+                        "error": "#ba1a1a",
+                        "outline-variant": "#c3c6d7",
+                        "surface": "#f8f9ff",
+                        "secondary-fixed": "#6ffbbe",
+                        "on-surface-variant": "#434655",
+                        "surface-container": "#e5eeff",
+                        "secondary-container": "#6cf8bb",
+                        "primary-fixed": "#dbe1ff",
+                        "tertiary-fixed-dim": "#ffb95f",
+                        "surface-bright": "#f8f9ff",
+                        "error-container": "#ffdad6",
+                        "surface-dim": "#cbdbf5",
+                        "surface-container-highest": "#d3e4fe",
+                        "inverse-primary": "#b4c5ff",
+                        "background": "#f8f9ff",
+                        "surface-container-high": "#dce9ff",
+                        "on-secondary-fixed": "#002113",
+                        "on-tertiary-fixed-variant": "#653e00",
+                        "surface-container-lowest": "#ffffff",
+                        "primary-container": "#2563eb",
+                        "on-tertiary": "#ffffff",
+                        "on-error": "#ffffff",
+                        "on-secondary-container": "#00714d",
+                        "secondary": "#006c49",
+                        "surface-variant": "#d3e4fe",
+                        "tertiary-container": "#996100",
+                        "secondary-fixed-dim": "#4edea3"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "fontFamily": {
+                        "body-base": ["Inter"],
+                        "title-lg": ["Lexend"],
+                        "label-caps": ["Inter"],
+                        "body-sm": ["Inter"],
+                        "headline-md": ["Lexend"],
+                        "display-lg": ["Lexend"]
+                    },
+                    "fontSize": {
+                        "body-base": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                        "title-lg": ["20px", {"lineHeight": "28px", "fontWeight": "500"}],
+                        "label-caps": ["12px", {"lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                        "body-sm": ["14px", {"lineHeight": "20px", "fontWeight": "400"}],
+                        "headline-md": ["32px", {"lineHeight": "40px", "fontWeight": "600"}],
+                        "display-lg": ["48px", {"lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "700"}]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .bg-login-mesh {
+            background-color: #f8f9ff;
+            background-image: radial-gradient(at 0% 0%, rgba(37, 99, 235, 0.05) 0px, transparent 50%),
+                              radial-gradient(at 100% 100%, rgba(0, 74, 198, 0.08) 0px, transparent 50%);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-login-mesh min-h-screen flex flex-col font-body-base text-on-surface antialiased">
+<main class="flex-grow flex items-center justify-center px-gutter py-xl">
+<div class="w-full max-w-[440px] flex flex-col gap-base">
+<div class="mb-lg text-center md:text-left">
+<div class="inline-flex items-center justify-center w-16 h-16 rounded-2xl bg-primary mb-md shadow-lg shadow-primary/20">
+<span class="material-symbols-outlined text-white text-4xl" data-icon="school">school</span>
+</div>
+<h1 class="font-headline-md text-headline-md text-on-background mb-xs tracking-tight">Welcome back!</h1>
+<p class="font-body-base text-body-base text-on-surface-variant">Continue your journey to academic excellence.</p>
+</div>
+<div class="bg-surface-container-lowest border border-outline-variant/30 rounded-3xl p-md md:p-lg shadow-[0px_10px_30px_rgba(37,99,235,0.08)]">
+<form class="flex flex-col gap-md" onsubmit="return false">
+<div class="flex flex-col gap-xs">
+<label class="font-label-caps text-label-caps text-on-surface-variant px-1" for="identifier">EMAIL OR PHONE NUMBER</label>
+<div class="relative">
+<span class="material-symbols-outlined absolute left-4 top-1/2 -translate-y-1/2 text-outline text-xl" data-icon="person">person</span>
+<input class="w-full pl-12 pr-4 py-3.5 bg-surface rounded-xl border border-outline-variant focus:border-primary focus:ring-4 focus:ring-primary/10 transition-all outline-none font-body-base text-body-base" id="identifier" placeholder="abebe@example.com" type="text"/>
+</div>
+</div>
+<div class="flex flex-col gap-xs">
+<div class="flex justify-between items-center px-1">
+<label class="font-label-caps text-label-caps text-on-surface-variant" for="password">PASSWORD</label>
+<a class="font-body-sm text-body-sm text-primary font-medium hover:underline" href="#">Forgot Password?</a>
+</div>
+<div class="relative">
+<span class="material-symbols-outlined absolute left-4 top-1/2 -translate-y-1/2 text-outline text-xl" data-icon="lock">lock</span>
+<input class="w-full pl-12 pr-12 py-3.5 bg-surface rounded-xl border border-outline-variant focus:border-primary focus:ring-4 focus:ring-primary/10 transition-all outline-none font-body-base text-body-base" id="password" placeholder="••••••••" type="password"/>
+<button class="absolute right-4 top-1/2 -translate-y-1/2 text-outline hover:text-on-surface transition-colors" type="button">
+<span class="material-symbols-outlined text-xl" data-icon="visibility">visibility</span>
+</button>
+</div>
+</div>
+<div class="flex items-center gap-sm px-1 py-1">
+<input class="w-5 h-5 rounded border-outline-variant text-primary focus:ring-primary transition-all" id="remember" type="checkbox"/>
+<label class="font-body-sm text-body-sm text-on-surface-variant select-none" for="remember">Remember me for 30 days</label>
+</div>
+<button class="w-full bg-primary hover:bg-surface-tint text-on-primary font-title-lg text-body-base py-4 rounded-xl shadow-lg shadow-primary/20 transition-all active:scale-[0.98] duration-200">
+                        Login
+                    </button>
+</form>
+<div class="relative my-lg">
+<div class="absolute inset-0 flex items-center">
+<div class="w-full border-t border-outline-variant/30"></div>
+</div>
+<div class="relative flex justify-center">
+<span class="bg-surface-container-lowest px-4 font-label-caps text-label-caps text-outline">OR CONTINUE WITH</span>
+</div>
+</div>
+<div class="grid grid-cols-2 gap-md">
+<button class="flex items-center justify-center gap-sm py-3 px-4 border border-outline-variant rounded-xl hover:bg-surface transition-colors active:scale-95 duration-200">
+<img alt="Google" class="w-5 h-5" data-alt="Google logo with vibrant colors on a clean transparent background for social authentication" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA67UNLXAq0LcQqM8KT7gQj1jItV-K1QnZLLYDQXKcwt58oVoO2w7w3-0MnjAN4XWBfJkxIUUYr7v-RMD-lg_rG1y40cfYD1gLDN-cFxkYETU3QLDeKv3ofKps7r-aGI7Dyml9Gt5HHYljxqDsAkWOzGjE8YXIjh60MIH3EQvS9VWKYUBO8tRhwJV6MExipcy2MtGjwkOkRLH76-y3tdLOXuEek3pS7v2e_7HCzDET9fOCbIAAmhH2Q24K6seFq5qVGcH0WCXCu9-tL"/>
+<span class="font-body-base text-body-sm font-medium">Google</span>
+</button>
+<button class="flex items-center justify-center gap-sm py-3 px-4 border border-outline-variant rounded-xl hover:bg-surface transition-colors active:scale-95 duration-200">
+<span class="material-symbols-outlined text-xl" data-icon="apple" style="font-variation-settings: 'FILL' 1;">ios</span>
+<span class="font-body-base text-body-sm font-medium">Apple</span>
+</button>
+</div>
+</div>
+<p class="text-center font-body-base text-body-sm mt-md text-on-surface-variant">
+                Don't have an account? <a class="text-primary font-semibold hover:underline" href="#">Sign up for free</a>
+</p>
+</div>
+</main>
+<footer class="py-lg px-gutter">
+<div class="max-w-container-max mx-auto flex flex-col md:flex-row justify-between items-center gap-md opacity-60">
+<div class="flex items-center gap-xs font-title-lg text-body-sm font-bold text-primary">
+                EthioLearn
+            </div>
+<div class="flex gap-lg">
+<a class="font-body-sm text-body-sm hover:text-primary transition-colors" href="#">Privacy Policy</a>
+<a class="font-body-sm text-body-sm hover:text-primary transition-colors" href="#">Terms of Service</a>
+<a class="font-body-sm text-body-sm hover:text-primary transition-colors" href="#">Help Center</a>
+</div>
+<p class="font-body-sm text-body-sm">© 2024 Ethiopian Scholar Tech</p>
+</div>
+</footer>
+<div class="fixed top-0 right-0 p-lg pointer-events-none hidden lg:block overflow-hidden w-1/3 h-full">
+<div class="relative w-full h-full">
+<div class="absolute top-20 right-[-10%] w-[500px] h-[500px] bg-primary/5 rounded-full blur-3xl"></div>
+<div class="absolute bottom-20 left-10 w-64 h-64 border border-primary/20 rounded-3xl rotate-12 flex items-center justify-center backdrop-blur-sm p-md shadow-2xl">
+<div class="w-full h-full rounded-2xl bg-white/40 flex flex-col items-center justify-center gap-sm">
+<span class="material-symbols-outlined text-primary text-5xl" data-icon="military_tech" data-weight="fill">military_tech</span>
+<div class="text-center">
+<p class="font-headline-md text-body-base text-on-surface">Top 1%</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Active Students</p>
+</div>
+</div>
+</div>
+<div class="absolute top-1/2 right-10 w-48 h-48 border border-secondary/20 rounded-full -rotate-6 flex items-center justify-center backdrop-blur-sm p-sm shadow-xl">
+<div class="w-full h-full rounded-full bg-white/40 flex flex-col items-center justify-center gap-xs">
+<span class="material-symbols-outlined text-secondary text-4xl" data-icon="bolt" data-weight="fill">bolt</span>
+<p class="font-title-lg text-body-sm font-bold text-on-surface">12 Day Streak</p>
+</div>
+</div>
+</div>
+</div>
+</body></html>

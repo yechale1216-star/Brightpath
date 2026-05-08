@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@100..900&amp;family=Inter:wght@100..900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-background": "#0b1c30",
+                        "secondary-fixed-dim": "#4edea3",
+                        "on-primary-fixed": "#00174b",
+                        "tertiary-fixed": "#ffddb8",
+                        "on-primary-container": "#eeefff",
+                        "primary-container": "#2563eb",
+                        "surface-dim": "#cbdbf5",
+                        "surface-container-low": "#eff4ff",
+                        "surface": "#f8f9ff",
+                        "on-primary-fixed-variant": "#003ea8",
+                        "background": "#f8f9ff",
+                        "secondary": "#006c49",
+                        "primary": "#004ac6",
+                        "tertiary-fixed-dim": "#ffb95f",
+                        "tertiary": "#784b00",
+                        "outline": "#737686",
+                        "on-secondary-fixed": "#002113",
+                        "on-tertiary": "#ffffff",
+                        "error": "#ba1a1a",
+                        "on-error-container": "#93000a",
+                        "on-tertiary-fixed-variant": "#653e00",
+                        "surface-bright": "#f8f9ff",
+                        "primary-fixed-dim": "#b4c5ff",
+                        "on-surface-variant": "#434655",
+                        "tertiary-container": "#996100",
+                        "on-secondary-fixed-variant": "#005236",
+                        "surface-container": "#e5eeff",
+                        "secondary-fixed": "#6ffbbe",
+                        "on-secondary": "#ffffff",
+                        "on-tertiary-container": "#ffeedd",
+                        "error-container": "#ffdad6",
+                        "on-tertiary-fixed": "#2a1700",
+                        "surface-tint": "#0053db",
+                        "surface-container-highest": "#d3e4fe",
+                        "on-secondary-container": "#00714d",
+                        "outline-variant": "#c3c6d7",
+                        "on-surface": "#0b1c30",
+                        "on-error": "#ffffff",
+                        "inverse-surface": "#213145",
+                        "secondary-container": "#6cf8bb",
+                        "inverse-on-surface": "#eaf1ff",
+                        "surface-container-lowest": "#ffffff",
+                        "primary-fixed": "#dbe1ff",
+                        "surface-container-high": "#dce9ff",
+                        "inverse-primary": "#b4c5ff",
+                        "surface-variant": "#d3e4fe",
+                        "on-primary": "#ffffff"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "xs": "4px",
+                        "md": "24px",
+                        "xl": "80px",
+                        "lg": "48px",
+                        "sm": "12px",
+                        "gutter": "24px",
+                        "container-max": "1280px",
+                        "base": "8px"
+                    },
+                    "fontFamily": {
+                        "label-caps": ["Inter"],
+                        "headline-md": ["Lexend"],
+                        "title-lg": ["Lexend"],
+                        "body-sm": ["Inter"],
+                        "body-base": ["Inter"],
+                        "display-lg": ["Lexend"]
+                    },
+                    "fontSize": {
+                        "label-caps": ["12px", {"lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                        "headline-md": ["32px", {"lineHeight": "40px", "fontWeight": "600"}],
+                        "title-lg": ["20px", {"lineHeight": "28px", "fontWeight": "500"}],
+                        "body-sm": ["14px", {"lineHeight": "20px", "fontWeight": "400"}],
+                        "body-base": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                        "display-lg": ["48px", {"lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "700"}]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .video-gradient {
+            background: linear-gradient(180deg, rgba(0,0,0,0) 0%, rgba(0,0,0,0.6) 100%);
+        }
+        .custom-scrollbar::-webkit-scrollbar {
+            height: 4px;
+        }
+        .custom-scrollbar::-webkit-scrollbar-track {
+            background: #f1f5f9;
+        }
+        .custom-scrollbar::-webkit-scrollbar-thumb {
+            background: #2563eb;
+            border-radius: 10px;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-background font-body-base antialiased">
+<!-- Top Navigation Bar -->
+<header class="sticky top-0 z-50 bg-white dark:bg-gray-900 border-b border-gray-100 dark:border-gray-800 shadow-[0px_10px_30px_rgba(37,99,235,0.08)] flex justify-between items-center w-full px-6 py-4">
+<div class="flex items-center gap-4">
+<button class="active:scale-95 transition-transform duration-150 text-blue-600">
+<span class="material-symbols-outlined">arrow_back</span>
+</button>
+<h1 class="font-lexend font-bold text-lg tracking-tight text-blue-600 dark:text-blue-400">Grade 12 Physics</h1>
+</div>
+<div class="flex items-center gap-3">
+<div class="bg-tertiary-container/10 px-3 py-1 rounded-full flex items-center gap-1.5 border border-tertiary-container/20">
+<span class="material-symbols-outlined text-tertiary" style="font-variation-settings: 'FILL' 1;">local_fire_department</span>
+<span class="font-headline-md text-sm text-tertiary">5 🔥</span>
+</div>
+</div>
+</header>
+<main class="max-w-container-max mx-auto px-gutter py-md pb-32">
+<!-- Dashboard Progress Header -->
+<section class="mb-lg">
+<div class="flex items-center justify-between mb-sm">
+<div>
+<h2 class="font-headline-md text-title-lg text-on-surface">Unit 3: Thermodynamics</h2>
+<p class="font-body-sm text-on-surface-variant">Chapter 1: The Laws of Energy</p>
+</div>
+<div class="text-right">
+<span class="font-label-caps text-primary">65% COMPLETED</span>
+</div>
+</div>
+<div class="w-full h-3 bg-surface-container rounded-full overflow-hidden relative">
+<div class="h-full bg-primary-container w-[65%] rounded-full relative">
+<div class="absolute right-0 top-0 h-full w-2 bg-white/30 blur-[2px]"></div>
+</div>
+</div>
+</section>
+<!-- Tabs Navigation -->
+<nav class="flex border-b border-outline-variant mb-md overflow-x-auto no-scrollbar">
+<button class="px-6 py-3 font-title-lg text-body-base border-b-2 border-primary text-primary flex items-center gap-2">
+<span class="material-symbols-outlined">play_circle</span>
+                Videos
+            </button>
+<button class="px-6 py-3 font-title-lg text-body-base text-on-surface-variant hover:text-primary transition-colors flex items-center gap-2">
+<span class="material-symbols-outlined">description</span>
+                Notes
+            </button>
+<button class="px-6 py-3 font-title-lg text-body-base text-on-surface-variant hover:text-primary transition-colors flex items-center gap-2">
+<span class="material-symbols-outlined">quiz</span>
+                Quizzes
+            </button>
+</nav>
+<!-- Content Area: Videos Section -->
+<div class="space-y-lg">
+<!-- Primary Player Container -->
+<div class="relative group aspect-video w-full bg-black rounded-xl overflow-hidden shadow-2xl">
+<img class="w-full h-full object-cover opacity-60" data-alt="Modern high-tech physics classroom background with abstract energy particles and mathematical formulas floating in 3D space" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCxLBizstFgX4_ssDuQJj9llBDE2Jn3iVUyUeXUt_FSdVUHPtu22wWtG4HW_PvV__zUUTiEF9UQJmKt9v9Te89cLthraw_1Fg3OuWpYg4fQp4oWdsD1K3IDXk47oBZg95AptaEKA5Mg-sjyqjhkoxmbhloPvSIuW8WY5pp6vxDReEUO87MxDlkQ1tVODMjnhNuo1Eg4-ad5fNKGpp6Yi77Myfb5r7S7koFTyx-7lbPH7faM45rkFOkVQKz4HRBAUd91j7e5pFjtlQZf"/>
+<div class="absolute inset-0 flex items-center justify-center">
+<button class="w-20 h-20 bg-primary-container text-white rounded-full flex items-center justify-center shadow-[0px_0px_40px_rgba(37,99,235,0.4)] active:scale-90 transition-transform">
+<span class="material-symbols-outlined text-4xl" style="font-variation-settings: 'FILL' 1;">play_arrow</span>
+</button>
+</div>
+<div class="absolute bottom-0 left-0 right-0 p-md video-gradient text-white">
+<div class="flex justify-between items-end">
+<div>
+<span class="bg-primary px-2 py-0.5 rounded text-[10px] font-bold uppercase tracking-widest mb-1 inline-block">Now Playing</span>
+<h3 class="font-headline-md text-xl">Part 1: Internal Energy &amp; Systems</h3>
+</div>
+<span class="font-body-sm opacity-90">12:45</span>
+</div>
+</div>
+</div>
+<!-- Series Section -->
+<section>
+<div class="flex items-center justify-between mb-md">
+<h4 class="font-headline-md text-title-lg text-on-surface">Thermodynamics Series</h4>
+<span class="font-label-caps text-on-surface-variant">8 VIDEOS • 2.5 HRS TOTAL</span>
+</div>
+<!-- Horizontal Scrollable Cards -->
+<div class="flex gap-md overflow-x-auto pb-4 custom-scrollbar -mx-gutter px-gutter">
+<!-- Part 1 (Active/Watched) -->
+<div class="flex-shrink-0 w-64 group cursor-pointer">
+<div class="relative rounded-lg overflow-hidden mb-3 aspect-[16/9] border-2 border-primary">
+<img class="w-full h-full object-cover" data-alt="Cinematic shot of physics lab equipment with blue laser beams and scientific glassware" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDRHvsj5UFikmy-u6CDY5xIaYrzY5HtqtkSPWEcIyo8LivexcKFxZf2rCVEomHyl3oNEio-ZhbCpDEDyMgAUr2dbdWYE5XhMnnkBk9FV95aveA7aDx-QjDxYZLca5TBxTVPlQCEx1JlPaPInIi45lfP-dlko21GN9N6DUvgVepraCiytpg2NskpY7q4sx56i-Thaj6P2yxgfQEg3jn0qkAncn0o_7yqX3VSY7X3k4lkuo0RoP06JemxqatGm7cTyqqlaqp77U0F1AaX"/>
+<div class="absolute inset-0 bg-primary/20 flex items-center justify-center">
+<span class="material-symbols-outlined text-white text-3xl">check_circle</span>
+</div>
+<div class="absolute bottom-0 left-0 h-1 bg-primary w-full"></div>
+</div>
+<h5 class="font-title-lg text-body-base text-primary mb-1">Part 1: Internal Energy</h5>
+<div class="flex items-center gap-2 text-body-sm text-on-surface-variant">
+<span class="material-symbols-outlined text-sm">schedule</span>
+                            12:45
+                        </div>
+</div>
+<!-- Part 2 -->
+<div class="flex-shrink-0 w-64 group cursor-pointer">
+<div class="relative rounded-lg overflow-hidden mb-3 aspect-[16/9] bg-surface-container-highest transition-transform group-hover:-translate-y-1">
+<img class="w-full h-full object-cover" data-alt="Digital representation of heat transfer and molecular motion in a vibrant blue and orange color palette" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAIeZxciw6SjBPqAFLZl4Sz7AFy2vnBQ4V-5OF1PgV5GEXl1Hu2Wybcq05QeJUX_x7qsS2Vij8bbnxxR1KSOCd-IZBQH8YhFX4vgrzxJAI-1TxX6V0Pm66xl9WRjRHWI5Dh8lU6YUcKohjmbb8VM_KPoFqSpe7eDBWF8a9lc8X3nyiNzvRRTjWtAbK3-OPzslNE6AW_wIT9N3qiBJGA-Ipllx1m5pZWcY7bJlEdBnMRmgiSyAOWAjX_4Pl0yRcnhHEDaZsA2aPeWKOz"/>
+<div class="absolute inset-0 bg-black/10 group-hover:bg-black/0 transition-colors"></div>
+</div>
+<h5 class="font-title-lg text-body-base text-on-surface mb-1">Part 2: Work &amp; Heat</h5>
+<div class="flex items-center gap-2 text-body-sm text-on-surface-variant">
+<span class="material-symbols-outlined text-sm">schedule</span>
+                            15:20
+                        </div>
+</div>
+<!-- Part 3 -->
+<div class="flex-shrink-0 w-64 group cursor-pointer">
+<div class="relative rounded-lg overflow-hidden mb-3 aspect-[16/9] bg-surface-container-highest transition-transform group-hover:-translate-y-1">
+<img class="w-full h-full object-cover" data-alt="Abstract visualization of mechanical energy and robotic parts in a dark futuristic setting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCye9pcKS_WoESiN7a1nT4MUUXv9OgRc7DD4FPb0y4EaLRblTzWSV8g1OLeajGno3EHPrDUvVTb3cGt0KapjdWcwOkgfVXQHd9bn25gDDqTyNEZuekxmI8GiU02FS8hTEOHfK49Yx9VzXbwvSeS4gXWi4yLQaB3SqJ6DgA8W6e0hm0Uq6RtHD9AgwyPhbI78zi420DYL7yYa9KFjXVCWnlhw8KcRRYMt1Gs38-R02OwMGsOKD7kjTJh8jtSxxGF-u8rAT4qRXiKB5Mh"/>
+<div class="absolute inset-0 bg-black/10 group-hover:bg-black/0 transition-colors"></div>
+</div>
+<h5 class="font-title-lg text-body-base text-on-surface mb-1">Part 3: The First Law</h5>
+<div class="flex items-center gap-2 text-body-sm text-on-surface-variant">
+<span class="material-symbols-outlined text-sm">schedule</span>
+                            18:10
+                        </div>
+</div>
+<!-- Part 4 -->
+<div class="flex-shrink-0 w-64 group cursor-pointer">
+<div class="relative rounded-lg overflow-hidden mb-3 aspect-[16/9] bg-surface-container-highest transition-transform group-hover:-translate-y-1 opacity-70">
+<img class="w-full h-full object-cover" data-alt="Macro photography of complex mechanical gear system with soft lighting and metallic textures" src="https://lh3.googleusercontent.com/aida-public/AB6AXuClhO29hBvxvyRudN8SQWBi9XeP-BCYK_heDEV05h-dk5-eG54Vf2AYYGS75bmvmRyK40Y-a-p4r7mvcGRsZrajR6_7GLFNByykbnyqq1DwM2f5ZA-6JMXhhuRZEoDCDtT52zA1C2swnK0FWCb2h669vCFiQWm5Kgir57m_p6H4YNIj1Shbmn-eH7KvMo-LQFsLEkeAZzCKGOJUO-W_Gdzt-72hb6094xHRDQlSv2ZzM4O40mJpo14_E0fY-wHdCi2xkgrN9pMsw7ht"/>
+<div class="absolute inset-0 bg-black/40 flex items-center justify-center">
+<span class="material-symbols-outlined text-white">lock</span>
+</div>
+</div>
+<h5 class="font-title-lg text-body-base text-on-surface-variant mb-1">Part 4: Specific Heat</h5>
+<div class="flex items-center gap-2 text-body-sm text-on-surface-variant">
+<span class="material-symbols-outlined text-sm">schedule</span>
+                            14:55
+                        </div>
+</div>
+</div>
+</section>
+<!-- Description / Notes Preview Card -->
+<div class="bg-white dark:bg-gray-800 rounded-2xl p-md border border-outline-variant shadow-sm">
+<div class="flex items-center justify-between mb-sm">
+<h4 class="font-title-lg text-primary">Lesson Description</h4>
+<button class="text-primary font-label-caps flex items-center gap-1">FULL NOTES <span class="material-symbols-outlined text-sm">arrow_forward</span></button>
+</div>
+<p class="font-body-base text-on-surface-variant leading-relaxed">
+                    In this lesson, we explore the fundamental concept of <strong class="text-on-surface">Internal Energy</strong>. You'll learn how heat and work interact at the molecular level and how these forces drive the engines of our modern world.
+                </p>
+<div class="mt-md flex flex-wrap gap-2">
+<span class="px-3 py-1 bg-surface-container text-primary rounded-full text-xs font-medium">#Thermodynamics</span>
+<span class="px-3 py-1 bg-surface-container text-primary rounded-full text-xs font-medium">#EnergyLaws</span>
+<span class="px-3 py-1 bg-surface-container text-primary rounded-full text-xs font-medium">#PhysicsGrade12</span>
+</div>
+</div>
+</div>
+</main>
+<!-- Bottom Action Bar -->
+<div class="fixed bottom-0 left-0 w-full bg-white/90 dark:bg-gray-900/90 backdrop-blur-md border-t border-gray-100 dark:border-gray-800 px-6 py-6 pb-safe z-[60] flex justify-center">
+<button class="w-full max-w-md bg-primary-container text-white py-4 rounded-xl font-headline-md text-lg shadow-[0px_10px_30px_rgba(37,99,235,0.2)] active:scale-[0.98] transition-all flex items-center justify-center gap-3">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+            Mark as Completed
+        </button>
+</div>
+<!-- Persistent Navigation Shell (Bottom) -->
+<footer class="md:hidden fixed bottom-0 left-0 w-full flex justify-around items-center px-4 py-3 pb-safe bg-white/90 dark:bg-gray-900/90 backdrop-blur-md border-t border-gray-100 dark:border-gray-800 shadow-[0px_-10px_30px_rgba(37,99,235,0.08)] z-50 rounded-t-2xl hidden">
+<div class="flex flex-col items-center justify-center text-blue-600 dark:text-blue-400 bg-blue-50 dark:bg-blue-900/30 rounded-xl px-4 py-1 active:translate-y-1 transition-all duration-200">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">school</span>
+<span class="font-lexend font-medium text-[10px] uppercase tracking-wider">Learn</span>
+</div>
+<div class="flex flex-col items-center justify-center text-gray-400 dark:text-gray-500 active:translate-y-1 transition-all duration-200 hover:text-blue-500">
+<span class="material-symbols-outlined">menu_book</span>
+<span class="font-lexend font-medium text-[10px] uppercase tracking-wider">Courses</span>
+</div>
+<div class="flex flex-col items-center justify-center text-gray-400 dark:text-gray-500 active:translate-y-1 transition-all duration-200 hover:text-blue-500">
+<span class="material-symbols-outlined">leaderboard</span>
+<span class="font-lexend font-medium text-[10px] uppercase tracking-wider">Ranking</span>
+</div>
+<div class="flex flex-col items-center justify-center text-gray-400 dark:text-gray-500 active:translate-y-1 transition-all duration-200 hover:text-blue-500">
+<span class="material-symbols-outlined">person</span>
+<span class="font-lexend font-medium text-[10px] uppercase tracking-wider">Profile</span>
+</div>
+</footer>
+</body></html>

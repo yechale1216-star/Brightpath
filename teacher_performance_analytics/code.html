@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Teacher Performance Analytics - Ethiopian Scholar Tech</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@300;400;500;600;700;800;900&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "tertiary-container": "#996100",
+                        "secondary-fixed-dim": "#4edea3",
+                        "secondary": "#006c49",
+                        "surface-variant": "#d3e4fe",
+                        "on-secondary-container": "#00714d",
+                        "on-tertiary": "#ffffff",
+                        "on-error": "#ffffff",
+                        "primary-container": "#2563eb",
+                        "on-tertiary-fixed-variant": "#653e00",
+                        "surface-container-lowest": "#ffffff",
+                        "on-secondary-fixed": "#002113",
+                        "surface-container-high": "#dce9ff",
+                        "inverse-primary": "#b4c5ff",
+                        "background": "#f8f9ff",
+                        "surface-bright": "#f8f9ff",
+                        "error-container": "#ffdad6",
+                        "surface-dim": "#cbdbf5",
+                        "surface-container-highest": "#d3e4fe",
+                        "tertiary-fixed-dim": "#ffb95f",
+                        "secondary-container": "#6cf8bb",
+                        "primary-fixed": "#dbe1ff",
+                        "on-surface-variant": "#434655",
+                        "surface-container": "#e5eeff",
+                        "secondary-fixed": "#6ffbbe",
+                        "surface": "#f8f9ff",
+                        "outline-variant": "#c3c6d7",
+                        "on-primary-container": "#eeefff",
+                        "error": "#ba1a1a",
+                        "surface-container-low": "#eff4ff",
+                        "outline": "#737686",
+                        "on-tertiary-container": "#ffeedd",
+                        "surface-tint": "#0053db",
+                        "on-primary-fixed": "#00174b",
+                        "on-tertiary-fixed": "#2a1700",
+                        "tertiary-fixed": "#ffddb8",
+                        "inverse-surface": "#213145",
+                        "on-secondary-fixed-variant": "#005236",
+                        "on-secondary": "#ffffff",
+                        "inverse-on-surface": "#eaf1ff",
+                        "primary": "#004ac6",
+                        "on-primary": "#ffffff",
+                        "primary-fixed-dim": "#b4c5ff",
+                        "on-primary-fixed-variant": "#003ea8",
+                        "on-error-container": "#93000a",
+                        "tertiary": "#784b00",
+                        "on-background": "#0b1c30",
+                        "on-surface": "#0b1c30"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "gutter": "24px",
+                        "base": "8px",
+                        "xl": "80px",
+                        "xs": "4px",
+                        "lg": "48px",
+                        "md": "24px",
+                        "sm": "12px",
+                        "container-max": "1280px"
+                    },
+                    "fontFamily": {
+                        "title-lg": ["Lexend"],
+                        "body-base": ["Inter"],
+                        "headline-md": ["Lexend"],
+                        "display-lg": ["Lexend"],
+                        "label-caps": ["Inter"],
+                        "body-sm": ["Inter"]
+                    },
+                    "fontSize": {
+                        "title-lg": ["20px", {"lineHeight": "28px", "fontWeight": "500"}],
+                        "body-base": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                        "headline-md": ["32px", {"lineHeight": "40px", "fontWeight": "600"}],
+                        "display-lg": ["48px", {"lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                        "label-caps": ["12px", {"lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                        "body-sm": ["14px", {"lineHeight": "20px", "fontWeight": "400"}]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .achievement-glow {
+            box-shadow: 0px 0px 15px rgba(255, 185, 95, 0.4);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-background font-body-base min-h-screen pb-24">
+<!-- TopAppBar -->
+<header class="bg-white/90 dark:bg-slate-950/90 backdrop-blur-md border-b border-slate-200/50 dark:border-slate-800/50 shadow-[0px_10px_30px_rgba(37,99,235,0.08)] docked full-width top-0 sticky z-50 flex justify-between items-center w-full px-6 h-16">
+<div class="flex items-center gap-4">
+<button class="text-blue-600 dark:text-blue-400 hover:bg-slate-50 dark:hover:bg-slate-900 transition-colors p-2 rounded-full">
+<span class="material-symbols-outlined">menu</span>
+</button>
+<h1 class="font-['Lexend'] font-semibold text-lg tracking-tight text-blue-600 dark:text-blue-400">Performance Analytics</h1>
+</div>
+<div class="flex items-center gap-4">
+<div class="w-10 h-10 rounded-full border-2 border-primary-container overflow-hidden">
+<img alt="Teacher Profile" data-alt="professional portrait of an Ethiopian teacher with a warm smile, wearing modern business casual attire in a clean office setting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAasKfmAR7ibT0_5IoOjUGYB2UzykGsp3kHc6tLnLcYNqPRDNC4GQsch2bUKXF3I7mmNuwrcNb-5ayq0N78I8qonWrO36QT1pD3KmckJpK_UCNXtZIvXJ3gKk9QmTV-LNPQszorAlbW3mIHMiWOZVlfP1PA43SAM_XQze-oerTbcC41fvnCOzFQDGqdNuedHsk3NMQ2x8-Af10KZNYVfTupfBr1qdOXNoD3UXwNHGnO7i5-PmgGji54gJdcqAhaOrg1bcsYwywcPzxD"/>
+</div>
+</div>
+</header>
+<main class="max-w-container-max mx-auto px-gutter py-md">
+<!-- Hero Overview Bento Grid -->
+<div class="grid grid-cols-1 md:grid-cols-3 gap-md mb-lg">
+<!-- Class Average -->
+<div class="bg-white p-md rounded-xl border border-outline-variant/30 shadow-[0px_10px_30px_rgba(37,99,235,0.05)] hover:-translate-y-1 transition-transform">
+<div class="flex justify-between items-start mb-sm">
+<span class="text-blue-600 bg-blue-50 p-2 rounded-lg material-symbols-outlined">analytics</span>
+<span class="text-secondary font-semibold text-body-sm">+2.4% vs last unit</span>
+</div>
+<h3 class="font-label-caps text-on-surface-variant mb-xs">AVERAGE CLASS SCORE</h3>
+<div class="text-headline-md font-display-lg text-primary">78%</div>
+<div class="w-full bg-surface-container rounded-full h-2 mt-4 overflow-hidden">
+<div class="bg-primary h-full rounded-full relative" style="width: 78%">
+<div class="absolute right-0 top-0 h-full w-2 bg-white/40 achievement-glow"></div>
+</div>
+</div>
+</div>
+<!-- Attendance -->
+<div class="bg-white p-md rounded-xl border border-outline-variant/30 shadow-[0px_10px_30px_rgba(37,99,235,0.05)] hover:-translate-y-1 transition-transform">
+<div class="flex justify-between items-start mb-sm">
+<span class="text-secondary bg-secondary-container/20 p-2 rounded-lg material-symbols-outlined">person_celebrate</span>
+<span class="text-tertiary font-semibold text-body-sm">Consistent</span>
+</div>
+<h3 class="font-label-caps text-on-surface-variant mb-xs">ATTENDANCE &amp; ENGAGEMENT</h3>
+<div class="text-headline-md font-display-lg text-secondary">92%</div>
+<div class="w-full bg-surface-container rounded-full h-2 mt-4 overflow-hidden">
+<div class="bg-secondary h-full rounded-full relative" style="width: 92%"></div>
+</div>
+</div>
+<!-- Assignments -->
+<div class="bg-white p-md rounded-xl border border-outline-variant/30 shadow-[0px_10px_30px_rgba(37,99,235,0.05)] hover:-translate-y-1 transition-transform">
+<div class="flex justify-between items-start mb-sm">
+<span class="text-tertiary bg-tertiary-fixed/30 p-2 rounded-lg material-symbols-outlined">assignment_turned_in</span>
+<span class="text-secondary font-semibold text-body-sm">480/512</span>
+</div>
+<h3 class="font-label-caps text-on-surface-variant mb-xs">ASSIGNMENTS COMPLETED</h3>
+<div class="text-headline-md font-display-lg text-tertiary">94<span class="text-title-lg">%</span></div>
+<div class="w-full bg-surface-container rounded-full h-2 mt-4 overflow-hidden">
+<div class="bg-tertiary h-full rounded-full relative" style="width: 94%"></div>
+</div>
+</div>
+</div>
+<!-- Middle Section: Trends and Subjects -->
+<div class="grid grid-cols-1 lg:grid-cols-3 gap-md mb-lg">
+<!-- Performance Trends Chart Area -->
+<div class="lg:col-span-2 bg-white p-md rounded-xl border border-outline-variant/30 shadow-[0px_10px_30px_rgba(37,99,235,0.05)]">
+<div class="flex justify-between items-center mb-md">
+<h2 class="font-headline-md text-title-lg text-on-surface">Performance Trends</h2>
+<select class="bg-surface-container border-none rounded-lg text-body-sm font-medium px-4 py-2 focus:ring-2 focus:ring-primary">
+<option>Last 4 Units</option>
+<option>Semester 1</option>
+</select>
+</div>
+<!-- Mock Chart -->
+<div class="relative h-64 w-full flex items-end justify-between px-4 pb-8 border-b border-outline-variant/20">
+<!-- Unit 1 -->
+<div class="flex flex-col items-center gap-2 w-1/4">
+<div class="w-full max-w-[40px] bg-primary/20 rounded-t-lg transition-all hover:bg-primary/40 h-40 relative group">
+<div class="absolute -top-8 left-1/2 -translate-x-1/2 bg-on-surface text-white text-[10px] px-2 py-1 rounded opacity-0 group-hover:opacity-100 transition-opacity">72%</div>
+</div>
+<span class="font-label-caps text-on-surface-variant">Unit 1</span>
+</div>
+<!-- Unit 2 -->
+<div class="flex flex-col items-center gap-2 w-1/4">
+<div class="w-full max-w-[40px] bg-primary/40 rounded-t-lg transition-all hover:bg-primary/60 h-44 relative group">
+<div class="absolute -top-8 left-1/2 -translate-x-1/2 bg-on-surface text-white text-[10px] px-2 py-1 rounded opacity-0 group-hover:opacity-100 transition-opacity">75%</div>
+</div>
+<span class="font-label-caps text-on-surface-variant">Unit 2</span>
+</div>
+<!-- Unit 3 -->
+<div class="flex flex-col items-center gap-2 w-1/4">
+<div class="w-full max-w-[40px] bg-primary/60 rounded-t-lg transition-all hover:bg-primary/80 h-42 relative group">
+<div class="absolute -top-8 left-1/2 -translate-x-1/2 bg-on-surface text-white text-[10px] px-2 py-1 rounded opacity-0 group-hover:opacity-100 transition-opacity">74%</div>
+</div>
+<span class="font-label-caps text-on-surface-variant">Unit 3</span>
+</div>
+<!-- Unit 4 -->
+<div class="flex flex-col items-center gap-2 w-1/4">
+<div class="w-full max-w-[40px] bg-primary rounded-t-lg transition-all hover:brightness-110 h-48 relative group">
+<div class="absolute -top-8 left-1/2 -translate-x-1/2 bg-on-surface text-white text-[10px] px-2 py-1 rounded opacity-0 group-hover:opacity-100 transition-opacity">78%</div>
+</div>
+<span class="font-label-caps text-on-surface-variant font-bold text-primary">Unit 4</span>
+</div>
+</div>
+</div>
+<!-- Subject-wise Breakdown -->
+<div class="bg-white p-md rounded-xl border border-outline-variant/30 shadow-[0px_10px_30px_rgba(37,99,235,0.05)]">
+<h2 class="font-headline-md text-title-lg text-on-surface mb-md">Subject Load</h2>
+<div class="space-y-4">
+<div class="p-4 rounded-xl bg-blue-50/50 border border-blue-100 group hover:bg-blue-50 transition-colors">
+<div class="flex justify-between items-center mb-2">
+<span class="font-title-lg text-primary text-base">Physics (Grade 11)</span>
+<span class="material-symbols-outlined text-primary">chevron_right</span>
+</div>
+<div class="flex justify-between text-body-sm text-on-surface-variant">
+<span>120 Students</span>
+<span class="font-bold text-primary">Avg: 82%</span>
+</div>
+</div>
+<div class="p-4 rounded-xl bg-secondary-container/10 border border-secondary/10 group hover:bg-secondary-container/20 transition-colors">
+<div class="flex justify-between items-center mb-2">
+<span class="font-title-lg text-secondary text-base">Chemistry (Grade 12)</span>
+<span class="material-symbols-outlined text-secondary">chevron_right</span>
+</div>
+<div class="flex justify-between text-body-sm text-on-surface-variant">
+<span>95 Students</span>
+<span class="font-bold text-secondary">Avg: 74%</span>
+</div>
+</div>
+</div>
+<button class="w-full mt-6 py-3 rounded-lg border-2 border-primary text-primary font-semibold hover:bg-primary hover:text-white transition-all">
+                    Detailed Report
+                </button>
+</div>
+</div>
+<!-- Student Insight Section -->
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-md">
+<!-- High Performers -->
+<div class="bg-white p-md rounded-xl border border-outline-variant/30 shadow-[0px_10px_30px_rgba(37,99,235,0.05)]">
+<div class="flex items-center gap-2 mb-md">
+<span class="material-symbols-outlined text-tertiary" style="font-variation-settings: 'FILL' 1;">workspace_premium</span>
+<h2 class="font-headline-md text-title-lg text-on-surface">High Performers</h2>
+</div>
+<div class="space-y-1">
+<div class="flex items-center gap-4 p-3 rounded-lg hover:bg-surface-container transition-colors">
+<div class="w-10 h-10 rounded-full border-2 border-tertiary p-0.5">
+<img alt="Abebe" class="rounded-full" data-alt="close-up portrait of a young Ethiopian male student looking confident and scholarly" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBITaIH5BvlFn79JXpNOJMizBg9aKxKU6vuQ92Gh8fh36qJCDr2uDHE03thPemymMg3d2CdDbZxamBxcOlUCWqkxZEGCGL8r6wepyUG5z3iDiZkPjV4SMuYDuu9dHLfrPQG6Gq2F6FBQwU-p-dRMiWMSyFltXGGuq7rbKAH1qOA27bj6gZso0j0mSWVpgemJNR1YZiM6xaxdj9vwy45-fdfU1qfNHRezlzUJpEXoRAdvYSlWRZaI64C_t0_Yfx0x8E-9hMbz3OVdSw1"/>
+</div>
+<div class="flex-1">
+<div class="font-semibold text-on-surface">Abebe Bikila</div>
+<div class="text-xs text-on-surface-variant">Grade 11-A • Physics</div>
+</div>
+<div class="text-right">
+<div class="font-display-lg text-title-lg text-tertiary">98%</div>
+<div class="text-[10px] font-bold text-tertiary uppercase">Streak: 12d</div>
+</div>
+</div>
+<div class="flex items-center gap-4 p-3 rounded-lg hover:bg-surface-container transition-colors">
+<div class="w-10 h-10 rounded-full border-2 border-slate-300 p-0.5">
+<img alt="Lili" class="rounded-full" data-alt="close-up portrait of a young Ethiopian female student with braided hair, focused and smiling" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAUPvhPoi--dNfZkUat281JKh1PYnIEORKmwFB2B6TpPYvW-fYhkJfiyh2zkA_T0IDcQJalwHv1ZGGFO9sYoWW8CBqMFqYi1GfTaBY93LyjIPN-uqctfOP_kKEsIJCXRen5e_VKphk8PGZGEgZQrfpE_R-UyXZkfeZyvyQjB_ZxBIgpNDuuZmAJcfA44wjRr49gJyocH-S9_sW4_yrsGAhxW4OpVaYl-yELfTXwSivNR6vF4jfoVM86gr6m5fU5dBL9lvV0cqfnJM6D"/>
+</div>
+<div class="flex-1">
+<div class="font-semibold text-on-surface">Lili Tesfaye</div>
+<div class="text-xs text-on-surface-variant">Grade 12-C • Chemistry</div>
+</div>
+<div class="text-right">
+<div class="font-display-lg text-title-lg text-slate-500">95%</div>
+<div class="text-[10px] font-bold text-slate-400 uppercase">Streak: 8d</div>
+</div>
+</div>
+<div class="flex items-center gap-4 p-3 rounded-lg hover:bg-surface-container transition-colors">
+<div class="w-10 h-10 rounded-full border-2 border-tertiary-container p-0.5">
+<img alt="Dawit" class="rounded-full" data-alt="portrait of a teenage Ethiopian boy wearing school uniform, smiling brightly" src="https://lh3.googleusercontent.com/aida-public/AB6AXuApxgKrM7sKeJlUovyM8ljDMFYPhxj6KkR_hSRllM5nVPDGjpDmkOQVQrAIYWeRZDsYfyQpDJYmNuChEduasCH88sSOhL6IcsOdEVnQoTMmx31vjUt2VQ0-BKNkvSEJStPITmpgDRgntWVb8lvZNZ87EOIQ8f-VKVmhTd4fRR2XHptdILSXFomXbqEDAwz9d2azfm5jvE-Sahkx6iUn4_XmcGemTYQqkjrOnw76VSRKtFkY4F33RMWiThCCSRSAF3sLMfAMgEdK1jAC"/>
+</div>
+<div class="flex-1">
+<div class="font-semibold text-on-surface">Dawit Solomon</div>
+<div class="text-xs text-on-surface-variant">Grade 11-A • Physics</div>
+</div>
+<div class="text-right">
+<div class="font-display-lg text-title-lg text-tertiary-container">94%</div>
+<div class="text-[10px] font-bold text-tertiary-container uppercase">Streak: 5d</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Students Needing Support -->
+<div class="bg-white p-md rounded-xl border border-outline-variant/30 shadow-[0px_10px_30px_rgba(37,99,235,0.05)]">
+<div class="flex items-center gap-2 mb-md">
+<span class="material-symbols-outlined text-error" style="font-variation-settings: 'FILL' 1;">error</span>
+<h2 class="font-headline-md text-title-lg text-on-surface">Needs Support</h2>
+</div>
+<div class="space-y-1">
+<div class="flex items-center gap-4 p-3 rounded-lg border-l-4 border-error hover:bg-error-container/20 transition-colors">
+<div class="flex-1">
+<div class="font-semibold text-on-surface">Samuel Girma</div>
+<div class="text-xs text-on-surface-variant">Missed 3 Physics assignments</div>
+</div>
+<button class="bg-error text-white text-xs font-bold px-3 py-1.5 rounded-lg hover:brightness-110">Nudge</button>
+</div>
+<div class="flex items-center gap-4 p-3 rounded-lg border-l-4 border-error/50 hover:bg-error-container/20 transition-colors">
+<div class="flex-1">
+<div class="font-semibold text-on-surface">Bethelhem T.</div>
+<div class="text-xs text-on-surface-variant">Score dropped by 15% in Unit 4</div>
+</div>
+<button class="bg-error/80 text-white text-xs font-bold px-3 py-1.5 rounded-lg hover:brightness-110">Schedule</button>
+</div>
+<div class="flex items-center gap-4 p-3 rounded-lg border-l-4 border-error/30 hover:bg-error-container/20 transition-colors">
+<div class="flex-1">
+<div class="font-semibold text-on-surface">Yonas Kassa</div>
+<div class="text-xs text-on-surface-variant">Incomplete Attendance (65%)</div>
+</div>
+<button class="bg-error/60 text-white text-xs font-bold px-3 py-1.5 rounded-lg hover:brightness-110">Alert</button>
+</div>
+</div>
+<p class="text-xs text-on-surface-variant mt-4 italic text-center">Intervention recommended for students with score drops &gt; 10%</p>
+</div>
+</div>
+</main>
+<!-- BottomNavBar -->
+<nav class="bg-white dark:bg-slate-900 border-t border-slate-200 dark:border-slate-800 shadow-[0px_-10px_30px_rgba(37,99,235,0.1)] fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-4 pt-3 pb-safe rounded-t-2xl">
+<a class="flex flex-col items-center justify-center text-slate-400 dark:text-slate-500 hover:text-blue-500 transition-colors" href="#">
+<span class="material-symbols-outlined" data-icon="dashboard">dashboard</span>
+<span class="font-['Lexend'] text-[10px] font-medium uppercase tracking-wider mt-1">Dashboard</span>
+</a>
+<a class="flex flex-col items-center justify-center text-slate-400 dark:text-slate-500 hover:text-blue-500 transition-colors" href="#">
+<span class="material-symbols-outlined" data-icon="auto_stories">auto_stories</span>
+<span class="font-['Lexend'] text-[10px] font-medium uppercase tracking-wider mt-1">Subjects</span>
+</a>
+<a class="flex flex-col items-center justify-center text-slate-400 dark:text-slate-500 hover:text-blue-500 transition-colors" href="#">
+<span class="material-symbols-outlined" data-icon="menu_book">menu_book</span>
+<span class="font-['Lexend'] text-[10px] font-medium uppercase tracking-wider mt-1">Lessons</span>
+</a>
+<a class="flex flex-col items-center justify-center text-slate-400 dark:text-slate-500 hover:text-blue-500 transition-colors" href="#">
+<span class="material-symbols-outlined" data-icon="quiz">quiz</span>
+<span class="font-['Lexend'] text-[10px] font-medium uppercase tracking-wider mt-1">Quizzes</span>
+</a>
+<a class="flex flex-col items-center justify-center bg-blue-50 dark:bg-blue-900/30 text-blue-600 dark:text-blue-300 rounded-xl px-3 py-1.5 transition-all duration-300 -translate-y-1" href="#">
+<span class="material-symbols-outlined" data-icon="monitoring">monitoring</span>
+<span class="font-['Lexend'] text-[10px] font-medium uppercase tracking-wider mt-1">Analytics</span>
+</a>
+</nav>
+</body></html>

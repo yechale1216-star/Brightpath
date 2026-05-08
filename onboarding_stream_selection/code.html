@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>EthioLearn - Stream Selection</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@300;400;500;600;700;800&amp;family=Inter:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "surface-bright": "#f8f9ff",
+                      "on-primary-container": "#eeefff",
+                      "secondary-fixed": "#6ffbbe",
+                      "on-secondary-container": "#00714d",
+                      "secondary-fixed-dim": "#4edea3",
+                      "surface-container-high": "#dce9ff",
+                      "primary-fixed-dim": "#b4c5ff",
+                      "surface-variant": "#d3e4fe",
+                      "on-primary-fixed-variant": "#003ea8",
+                      "on-tertiary-container": "#ffeedd",
+                      "inverse-surface": "#213145",
+                      "primary": "#004ac6",
+                      "on-secondary-fixed-variant": "#005236",
+                      "on-error": "#ffffff",
+                      "on-background": "#0b1c30",
+                      "surface-container-highest": "#d3e4fe",
+                      "on-tertiary": "#ffffff",
+                      "on-secondary": "#ffffff",
+                      "surface-tint": "#0053db",
+                      "outline-variant": "#c3c6d7",
+                      "tertiary-container": "#996100",
+                      "primary-fixed": "#dbe1ff",
+                      "on-surface": "#0b1c30",
+                      "on-tertiary-fixed": "#2a1700",
+                      "on-surface-variant": "#434655",
+                      "tertiary-fixed-dim": "#ffb95f",
+                      "on-error-container": "#93000a",
+                      "secondary-container": "#6cf8bb",
+                      "surface": "#f8f9ff",
+                      "on-secondary-fixed": "#002113",
+                      "surface-container-lowest": "#ffffff",
+                      "on-primary": "#ffffff",
+                      "error-container": "#ffdad6",
+                      "surface-container": "#e5eeff",
+                      "surface-container-low": "#eff4ff",
+                      "inverse-primary": "#b4c5ff",
+                      "on-tertiary-fixed-variant": "#653e00",
+                      "tertiary": "#784b00",
+                      "inverse-on-surface": "#eaf1ff",
+                      "surface-dim": "#cbdbf5",
+                      "tertiary-fixed": "#ffddb8",
+                      "outline": "#737686",
+                      "error": "#ba1a1a",
+                      "secondary": "#006c49",
+                      "primary-container": "#2563eb",
+                      "on-primary-fixed": "#00174b",
+                      "background": "#f8f9ff"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.25rem",
+                      "lg": "0.5rem",
+                      "xl": "0.75rem",
+                      "full": "9999px"
+              },
+              "spacing": {
+                      "xs": "4px",
+                      "md": "24px",
+                      "base": "8px",
+                      "sm": "12px",
+                      "lg": "48px",
+                      "xl": "80px",
+                      "gutter": "24px",
+                      "container-max": "1280px"
+              },
+              "fontFamily": {
+                      "title-lg": ["Lexend"],
+                      "body-base": ["Inter"],
+                      "display-lg": ["Lexend"],
+                      "body-sm": ["Inter"],
+                      "label-caps": ["Inter"],
+                      "headline-md": ["Lexend"]
+              },
+              "fontSize": {
+                      "title-lg": ["20px", {"lineHeight": "28px", "fontWeight": "500"}],
+                      "body-base": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                      "display-lg": ["48px", {"lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                      "body-sm": ["14px", {"lineHeight": "20px", "fontWeight": "400"}],
+                      "label-caps": ["12px", {"lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                      "headline-md": ["32px", {"lineHeight": "40px", "fontWeight": "600"}]
+              }
+            },
+          },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            display: inline-block;
+            line-height: 1;
+        }
+        .stream-card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0px 20px 40px rgba(37, 99, 235, 0.12);
+        }
+        .glow-edge {
+            box-shadow: 0 0 15px rgba(111, 251, 190, 0.4);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface-bright text-on-background font-body-base min-h-screen selection:bg-primary-fixed">
+<div class="fixed top-0 left-0 w-full z-50 flex items-center justify-between px-md h-16 bg-slate-50 border-b border-slate-200 shadow-sm">
+<div class="flex items-center gap-base">
+<span class="material-symbols-outlined text-primary text-headline-md" data-icon="arrow_back">arrow_back</span>
+<span class="font-lexend tracking-tight antialiased text-xl font-extrabold text-blue-600">EthioLearn</span>
+</div>
+<span class="material-symbols-outlined text-slate-500" data-icon="help">help</span>
+</div>
+<main class="pt-24 pb-32 px-gutter max-w-container-max mx-auto">
+<div class="max-w-3xl mx-auto">
+<div class="mb-xl flex flex-col items-center">
+<div class="w-full bg-surface-container-high h-2 rounded-full mb-base overflow-hidden">
+<div class="bg-secondary h-full w-full rounded-full glow-edge transition-all duration-1000"></div>
+</div>
+<p class="font-label-caps text-label-caps text-primary uppercase tracking-[0.2em]">Step 2 of 2</p>
+</div>
+<div class="text-center mb-xl">
+<h1 class="font-display-lg text-headline-md md:text-display-lg text-on-background mb-sm">Choose Your Path</h1>
+<p class="text-on-surface-variant font-body-base max-w-lg mx-auto">Grade 11 and 12 are pivotal years. Select the stream that aligns with your future university goals and career aspirations.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-md items-stretch">
+<div class="stream-card group cursor-pointer bg-surface-container-lowest border border-outline-variant p-lg rounded-xl transition-all duration-300 flex flex-col items-center text-center">
+<div class="w-24 h-24 bg-primary-fixed rounded-full flex items-center justify-center mb-md group-hover:bg-primary group-hover:text-on-primary transition-colors duration-300">
+<span class="material-symbols-outlined text-[48px]" data-icon="atom">atm</span>
+</div>
+<h2 class="font-title-lg text-title-lg text-on-surface mb-xs">Natural Science</h2>
+<p class="text-body-sm text-on-surface-variant mb-md">Focus on Biology, Chemistry, Physics, and Advanced Mathematics. Ideal for Engineering and Medicine.</p>
+<div class="mt-auto flex flex-wrap justify-center gap-xs">
+<span class="px-base py-1 bg-surface-container-low text-on-surface-variant text-[10px] rounded-full font-label-caps">PHYSICS</span>
+<span class="px-base py-1 bg-surface-container-low text-on-surface-variant text-[10px] rounded-full font-label-caps">BIOLOGY</span>
+<span class="px-base py-1 bg-surface-container-low text-on-surface-variant text-[10px] rounded-full font-label-caps">CHEMISTRY</span>
+</div>
+</div>
+<div class="stream-card group cursor-pointer bg-surface-container-lowest border-2 border-primary p-lg rounded-xl transition-all duration-300 flex flex-col items-center text-center relative overflow-hidden shadow-lg shadow-primary/10">
+<div class="absolute top-4 right-4 text-primary">
+<span class="material-symbols-outlined" data-icon="check_circle" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+</div>
+<div class="w-24 h-24 bg-primary text-on-primary rounded-full flex items-center justify-center mb-md">
+<span class="material-symbols-outlined text-[48px]" data-icon="public">public</span>
+</div>
+<h2 class="font-title-lg text-title-lg text-on-surface mb-xs">Social Science</h2>
+<p class="text-body-sm text-on-surface-variant mb-md">Focus on Geography, History, Economics, and Business. Ideal for Law, Management, and Humanities.</p>
+<div class="mt-auto flex flex-wrap justify-center gap-xs">
+<span class="px-base py-1 bg-surface-container-low text-on-surface-variant text-[10px] rounded-full font-label-caps">HISTORY</span>
+<span class="px-base py-1 bg-surface-container-low text-on-surface-variant text-[10px] rounded-full font-label-caps">ECONOMICS</span>
+<span class="px-base py-1 bg-surface-container-low text-on-surface-variant text-[10px] rounded-full font-label-caps">GEOGRAPHY</span>
+</div>
+</div>
+</div>
+<div class="mt-xl flex flex-col items-center gap-base">
+<button class="w-full max-w-sm bg-primary text-on-primary font-lexend text-body-base py-4 rounded-xl shadow-lg hover:bg-primary/90 active:scale-95 transition-all duration-200 font-bold uppercase tracking-widest">
+                    Finish Setup
+                </button>
+<p class="text-body-sm text-slate-400">You can change this later in Profile Settings</p>
+</div>
+</div>
+</main>
+<div class="fixed bottom-0 left-0 w-full p-gutter pointer-events-none overflow-hidden h-64 -z-10">
+<div class="absolute bottom-[-10%] right-[-5%] w-96 h-96 bg-primary/5 rounded-full blur-3xl"></div>
+<div class="absolute bottom-[20%] left-[-10%] w-64 h-64 bg-secondary-container/10 rounded-full blur-3xl"></div>
+</div>
+<section class="max-w-container-max mx-auto px-gutter py-xl">
+<div class="grid grid-cols-1 md:grid-cols-3 gap-md">
+<div class="relative h-48 rounded-2xl overflow-hidden group">
+<img alt="Science lab" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" data-alt="Modern high school science laboratory with microscopes and glassware under bright clean professional lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCHaJ6SR4B6ellMvTNOV66IlbylMv1FBsMIMV4Vde_34vZp_GdXPZJfG0riZEgPSZ17FM47Dva_doP8TPEu23czy1_3HiaNJ4tMaDI2rv74cyxb0XCUEEd8mPsUuo9oFPOF2xRpHLWYzIS-8mhuxfnLrRCkCUopgGMpDu1TuJcGtZ2y7hlSjl8JVcR0J8f6nA6R9O32u8xDYBwx6d0L1k5ZXCowKj6HJ-rKgukPOPY3U5RI9r69y6jkzwl-vPCIGx2NVmkw-y4btQIC"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
+<div class="absolute bottom-4 left-4 text-white">
+<p class="font-title-lg text-sm uppercase">Innovation</p>
+</div>
+</div>
+<div class="relative h-48 rounded-2xl overflow-hidden group">
+<img alt="Collaboration" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" data-alt="Two diverse students collaborating on a project in a sunlit modern library setting with vibrant academic energy" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAuFJ0AzE2oMDOzaR-bD3Cju3L3nv4kIAlvpJUGz9nbCDzcyC-bFs_TTl-PSNkOUHuRCh9fNTW85OBiBHzDn7Me4ZGdEQN9apPTxjAyvceRqpBTfH1FLm_XuLqOG3CBIR5dzRzCk858B_MhYGKTDaKZL9i-SwPvL6WPNhcZVUXRJVY5_jotssypJgF3NK5kh23H10Hmc6TIDwt-zzDjYKmdTHsAdsOzv4wI6yId_4Jve9vpG88qQd9DPyGx2BMyl2Wlq3WfVt7WLnCw"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
+<div class="absolute bottom-4 left-4 text-white">
+<p class="font-title-lg text-sm uppercase">Community</p>
+</div>
+</div>
+<div class="relative h-48 rounded-2xl overflow-hidden group">
+<img alt="Business" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" data-alt="A clean professional workspace with architectural blueprints and a digital tablet showing educational progress charts" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDNfaFUhDJoysMhiET-eJt3IsGrGyJHKzzISUv_fONr-JDodZcQyo1Y-n27grK2gsGs2Hzxq40389U9LGwCTpQs-khsUa8v3dGWqq8UKLSQrpj4xjqLzZOHZFac5_g3ZH9kAn8zF1kMDHvRnOO9u5cAipiVEuRFC6PHuFO8ABZUK_x0OxTiiUp3UoFReWhtqini17_-e3CcR8c8V9OKmbzlCajnGFUJ1byldbdxchjeT3s4SKRgAAHzrBmULySSPXs00o4I8FsISP-h"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
+<div class="absolute bottom-4 left-4 text-white">
+<p class="font-title-lg text-sm uppercase">Excellence</p>
+</div>
+</div>
+</div>
+</section>
+</body></html>

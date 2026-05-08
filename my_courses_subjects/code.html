@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>EduVision - My Courses</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@100..900&amp;family=Inter:wght@100..900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-tertiary-fixed": "#2a1700",
+                    "on-secondary-container": "#00714d",
+                    "on-primary-fixed": "#00174b",
+                    "tertiary-fixed": "#ffddb8",
+                    "surface-bright": "#f8f9ff",
+                    "surface-tint": "#0053db",
+                    "outline-variant": "#c3c6d7",
+                    "on-error": "#ffffff",
+                    "primary-container": "#2563eb",
+                    "surface-container-high": "#dce9ff",
+                    "tertiary-container": "#996100",
+                    "surface-variant": "#d3e4fe",
+                    "secondary-container": "#6cf8bb",
+                    "inverse-primary": "#b4c5ff",
+                    "on-surface": "#0b1c30",
+                    "on-tertiary": "#ffffff",
+                    "surface-container-low": "#eff4ff",
+                    "background": "#f8f9ff",
+                    "on-primary-container": "#eeefff",
+                    "surface-dim": "#cbdbf5",
+                    "on-primary": "#ffffff",
+                    "primary-fixed": "#dbe1ff",
+                    "secondary-fixed-dim": "#4edea3",
+                    "on-error-container": "#93000a",
+                    "on-primary-fixed-variant": "#003ea8",
+                    "primary": "#004ac6",
+                    "surface-container-lowest": "#ffffff",
+                    "inverse-on-surface": "#eaf1ff",
+                    "error-container": "#ffdad6",
+                    "on-secondary-fixed-variant": "#005236",
+                    "on-secondary": "#ffffff",
+                    "on-secondary-fixed": "#002113",
+                    "outline": "#737686",
+                    "secondary-fixed": "#6ffbbe",
+                    "primary-fixed-dim": "#b4c5ff",
+                    "on-background": "#0b1c30",
+                    "inverse-surface": "#213145",
+                    "surface-container": "#e5eeff",
+                    "surface-container-highest": "#d3e4fe",
+                    "on-surface-variant": "#434655",
+                    "on-tertiary-container": "#ffeedd",
+                    "secondary": "#006c49",
+                    "error": "#ba1a1a",
+                    "surface": "#f8f9ff",
+                    "on-tertiary-fixed-variant": "#653e00",
+                    "tertiary": "#784b00",
+                    "tertiary-fixed-dim": "#ffb95f"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "fontFamily": {
+                    "title-lg": ["Lexend"],
+                    "display-lg": ["Lexend"],
+                    "body-sm": ["Inter"],
+                    "headline-md": ["Lexend"],
+                    "label-caps": ["Inter"],
+                    "body-base": ["Inter"]
+            },
+            "fontSize": {
+                    "title-lg": ["20px", {"lineHeight": "28px", "fontWeight": "500"}],
+                    "display-lg": ["48px", {"lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "body-sm": ["14px", {"lineHeight": "20px", "fontWeight": "400"}],
+                    "headline-md": ["32px", {"lineHeight": "40px", "fontWeight": "600"}],
+                    "label-caps": ["12px", {"lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                    "body-base": ["16px", {"lineHeight": "24px", "fontWeight": "400"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .glass-card {
+            background: rgba(255, 255, 255, 0.7);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.3);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background font-body-base text-on-background min-h-screen pb-24">
+<!-- TopAppBar -->
+<header class="bg-white dark:bg-gray-950 border-b border-gray-100 dark:border-gray-800 shadow-[0px_10px_30px_rgba(37,99,235,0.08)] docked full-width top-0 z-50 flex justify-between items-center w-full px-4 h-16 sticky">
+<div class="flex items-center gap-4">
+<button class="hover:bg-blue-50 dark:hover:bg-blue-900/30 transition-colors p-2 rounded-full active:scale-95 duration-150">
+<span class="material-symbols-outlined text-blue-600 dark:text-blue-400">menu</span>
+</button>
+<h1 class="font-lexend font-bold text-lg tracking-tight text-xl font-black text-blue-600 dark:text-blue-500 italic">EduVision</h1>
+</div>
+<div class="flex items-center gap-4">
+<div class="hidden md:flex gap-6 mr-6">
+<a class="font-lexend font-medium text-sm text-blue-600 dark:text-blue-400" href="#">Home</a>
+<a class="font-lexend font-medium text-sm text-gray-500 dark:text-gray-400 hover:text-blue-600" href="#">Courses</a>
+<a class="font-lexend font-medium text-sm text-gray-500 dark:text-gray-400 hover:text-blue-600" href="#">Progress</a>
+<a class="font-lexend font-medium text-sm text-gray-500 dark:text-gray-400 hover:text-blue-600" href="#">Community</a>
+</div>
+<img alt="Student Avatar" class="w-10 h-10 rounded-full object-cover border-2 border-primary-container" data-alt="Close up portrait of a young smiling African student in a modern educational setting with warm natural lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBTHD61XB_r2HbD4eG6_PFkqE9QHH6NcNI9uBsJSfkcbc5IhvXy_07OvxG1saSvWr-Z-KVc5wxCJ6XnyOidGxH4YBJqL-PXDT9pQ_lGdtFjma3JBhW20p2yJ_YDogKQrp6uk7nzHrZyPtpR4VHHWmQF3tpUqFiiN81aEjXtuQcymv7asANMtDHZlw5LYJbQ4I8vhTpXuzzQYlNpYdh64kry9UjJsQBlOvuuJB686oeLH-wFwox_GzbbrWQgi-pOGnjX2c9DOjHuN5k2"/>
+</div>
+</header>
+<main class="max-w-container-max mx-auto px-gutter py-8">
+<!-- Header Section -->
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10">
+<div>
+<h2 class="font-display-lg text-display-lg text-on-surface mb-2">My Courses</h2>
+<p class="font-body-base text-on-surface-variant max-w-2xl">Manage your academic journey. You are currently enrolled in <span class="font-bold text-primary">8 subjects</span> for Grade 11 Natural Science.</p>
+</div>
+<div class="flex items-center gap-2 bg-secondary-container/20 text-on-secondary-container px-4 py-2 rounded-full">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">local_fire_department</span>
+<span class="font-label-caps text-label-caps">7 DAY STREAK 🔥</span>
+</div>
+</div>
+<!-- Search & Filter Bar -->
+<div class="glass-card p-4 rounded-2xl flex flex-col lg:flex-row gap-4 mb-8 shadow-sm">
+<div class="relative flex-grow">
+<span class="material-symbols-outlined absolute left-4 top-1/2 -translate-y-1/2 text-outline">search</span>
+<input class="w-full pl-12 pr-4 py-3 bg-white border border-outline-variant rounded-xl focus:ring-2 focus:ring-primary focus:border-primary outline-none transition-all" placeholder="Search subjects or chapters..." type="text"/>
+</div>
+<div class="flex gap-2 overflow-x-auto pb-2 lg:pb-0">
+<select class="bg-white border border-outline-variant rounded-xl px-4 py-3 font-body-sm text-on-surface outline-none focus:ring-2 focus:ring-primary min-w-[140px]">
+<option>All Grades</option>
+<option selected="">Grade 11</option>
+<option>Grade 12</option>
+</select>
+<select class="bg-white border border-outline-variant rounded-xl px-4 py-3 font-body-sm text-on-surface outline-none focus:ring-2 focus:ring-primary min-w-[160px]">
+<option>All Streams</option>
+<option selected="">Natural Science</option>
+<option>Social Science</option>
+</select>
+<button class="bg-primary text-on-primary px-6 py-3 rounded-xl font-label-caps hover:bg-primary-container transition-all active:scale-95 flex items-center gap-2">
+<span class="material-symbols-outlined">filter_list</span>
+                    REFINE
+                </button>
+</div>
+</div>
+<!-- Courses Grid -->
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+<!-- Course Card 1: Physics (In Progress) -->
+<div class="bg-white rounded-2xl overflow-hidden border border-gray-100 shadow-[0px_10px_30px_rgba(37,99,235,0.05)] hover:-translate-y-2 transition-transform duration-300">
+<div class="relative h-48 w-full overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="Abstract visualization of quantum physics particles with glowing blue lines and sparks on a deep space background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAipUksg9E3o3aJIbPhiMPuvX4TWjZY9doaTmph9q59qfJ4smY1---CoBs2M8zHiknBgjKc_voUXTY3Y1qCp0JdQCWXKoLSh2TYFUg-22qWoS1sC8417hjpADqqC7_bamRX4Ps5Zqg7wUG5p4nwcTvDwopN0pHtzcUyxAnc2zvOhtKlAHbNvy_nmKeYU7AebWOmtoMnzkvghh37Q4EzDls59on1wV-i6GZSTYrpphgw0YUNHwegbx9E7-qglRIKOyi5ep5q939iBEDy"/>
+<div class="absolute top-4 left-4 bg-white/90 backdrop-blur px-3 py-1 rounded-full text-[10px] font-bold text-primary flex items-center gap-1">
+<span class="material-symbols-outlined text-sm">auto_awesome</span>
+                        AUTO-ENROLLED
+                    </div>
+</div>
+<div class="p-6">
+<div class="flex justify-between items-start mb-4">
+<div>
+<span class="font-label-caps text-label-caps text-primary uppercase">Natural Science</span>
+<h3 class="font-title-lg text-title-lg text-on-surface">Physics Grade 11</h3>
+</div>
+<span class="bg-primary-container/10 text-primary px-3 py-1 rounded-lg font-label-caps text-[10px]">IN PROGRESS</span>
+</div>
+<div class="space-y-4">
+<div class="flex justify-between items-end">
+<span class="font-body-sm text-body-sm text-on-surface-variant">Course Progress</span>
+<span class="font-title-lg text-primary">65%</span>
+</div>
+<!-- Custom Detailed Progress Bar -->
+<div class="relative w-full h-3 bg-surface-container rounded-full overflow-hidden">
+<div class="absolute top-0 left-0 h-full bg-primary rounded-full shadow-[0px_0px_10px_rgba(37,99,235,0.5)]" style="width: 65%;">
+<div class="absolute top-0 right-0 h-full w-2 bg-white/30 animate-pulse"></div>
+</div>
+</div>
+<div class="flex items-center gap-4 pt-2 border-t border-gray-50">
+<div class="flex -space-x-2">
+<img alt="" class="w-6 h-6 rounded-full border-2 border-white" data-alt="Small avatar of a female student" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC6vF_bxzYFcpS0LTDgcemiZGYuck92l1DV9J9sVXQZAIqoqYdm2RBtLoQKZuhDRIcNNxJ-nIPxzuDTtWFcl2Highh_1Vpys6ULXf9HzHLL9Dbs0yoyvIzbFg_LNlgKYu5o62gOBpGqwYPNJlbEUXbfkLQ3wQ2KQfKAkGYTXP35TzxsFGpvqrfDg2XUyA7Cc6THjBnsjdgzs-sRs_RSEskCH-9dD0n5Cxsq9y4AA3AsRf4MJTZ6JFMbP2yeJF1SYan_Uyu7hqGSlmqn"/>
+<img alt="" class="w-6 h-6 rounded-full border-2 border-white" data-alt="Small avatar of a male student" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAKWy-Eo9MLcwz812DhLUsYBoTCeA2fKABEYT-oRWkO7w9iry3AEMdYXOU7CU6l16RPZtGK44pmprohDbtgwUgIsfVPpxPb0DV0E4ZwqHSE5rcHDRv-KlWmCwjiDzTVDOSVBabFYR0P16lWPROlM6XGx7c05Jf4gOQZ4gu88pabbNrHiISk6Y-tGp-rmLygiAUDLLWj0xCcSa2RvIWqsJPt-U-vPNRM4eOLdcYLQSQtLqrRFJrRkIS5dm89p9r3kZYm1ygbkJiGAfDI"/>
+<div class="w-6 h-6 rounded-full border-2 border-white bg-surface-variant flex items-center justify-center text-[8px] font-bold">+12</div>
+</div>
+<span class="text-[11px] text-outline">Learning with peers</span>
+</div>
+</div>
+<button class="w-full mt-6 bg-primary text-on-primary py-3 rounded-xl font-label-caps hover:bg-primary-container transition-all flex items-center justify-center gap-2">
+                        CONTINUE LEARNING
+                        <span class="material-symbols-outlined text-sm">arrow_forward</span>
+</button>
+</div>
+</div>
+<!-- Course Card 2: Math (Completed) -->
+<div class="bg-white rounded-2xl overflow-hidden border border-gray-100 shadow-[0px_10px_30px_rgba(37,99,235,0.05)] hover:-translate-y-2 transition-transform duration-300">
+<div class="relative h-48 w-full overflow-hidden">
+<img class="w-full h-full object-cover grayscale" data-alt="Complex mathematical equations written on a dark green chalkboard with soft focus bokeh lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA3JvqQTm8_4aMfBz9ANmBkQ3GlkXscmwGxbsdBWgQB7XUFnP_JJmCywLHGP_o_dCx6dYIj1AhwaNMIPJh0Q3JGCAsHsqfmNlnOf7CA2h9ikINVmcQzcQX5u8tGnELBWSq0pvSGvZ2OLYtD91vKRR0bSR6X0uxsEgKU8J-p_9kZmv8AFlch9Km1Cj4Of-PzHQHfJ5_LeJ0uQd4BDRMq8lIl9DteJfwhBkSXpzShYKYcQo0AofyfXF-Onq5XA-8d5FfzV_4ESQfGqdK2"/>
+<div class="absolute top-4 left-4 bg-white/90 backdrop-blur px-3 py-1 rounded-full text-[10px] font-bold text-secondary flex items-center gap-1">
+<span class="material-symbols-outlined text-sm">person_add</span>
+                        MANUALLY ENROLLED
+                    </div>
+<div class="absolute inset-0 bg-secondary/20 flex items-center justify-center">
+<span class="material-symbols-outlined text-white text-5xl" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+</div>
+</div>
+<div class="p-6">
+<div class="flex justify-between items-start mb-4">
+<div>
+<span class="font-label-caps text-label-caps text-primary uppercase">Core Subject</span>
+<h3 class="font-title-lg text-title-lg text-on-surface">Calculus Fundamentals</h3>
+</div>
+<span class="bg-secondary-container/20 text-on-secondary-container px-3 py-1 rounded-lg font-label-caps text-[10px]">COMPLETED</span>
+</div>
+<div class="space-y-4">
+<div class="flex justify-between items-end">
+<span class="font-body-sm text-body-sm text-on-surface-variant">Course Progress</span>
+<span class="font-title-lg text-on-secondary-container">100%</span>
+</div>
+<div class="relative w-full h-3 bg-surface-container rounded-full overflow-hidden">
+<div class="absolute top-0 left-0 h-full bg-on-secondary-container rounded-full" style="width: 100%;"></div>
+</div>
+<div class="flex items-center gap-2 p-3 bg-secondary-container/10 rounded-xl">
+<span class="material-symbols-outlined text-secondary" style="font-variation-settings: 'FILL' 1;">military_tech</span>
+<span class="text-xs text-on-secondary-container font-medium">Certificate Earned on Oct 12</span>
+</div>
+</div>
+<button class="w-full mt-6 border-2 border-primary text-primary py-3 rounded-xl font-label-caps hover:bg-blue-50 transition-all flex items-center justify-center gap-2">
+                        REVIEW CONTENT
+                        <span class="material-symbols-outlined text-sm">history</span>
+</button>
+</div>
+</div>
+<!-- Course Card 3: History (New/Started) -->
+<div class="bg-white rounded-2xl overflow-hidden border border-gray-100 shadow-[0px_10px_30px_rgba(37,99,235,0.05)] hover:-translate-y-2 transition-transform duration-300">
+<div class="relative h-48 w-full overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="Sunlit close-up of an ancient stone wall with intricate carvings from an archaeological site at sunset" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAm8AAiCHgJa4xSKQ_VFRx0rqrTk464gQuhzkLJZsfpjAdSRrS5IOOtM4f19zJr2Mbg-QcD1QfWtztwhYXyrl6FbyASW-zP0o9J062xwXm2j-Olh1w_yVmANZ6vI3zO2C-P1vWuZENM9fle-A5YbXjDG9C0LzcWU7-Xo6y53CRuI7a61P3w5lSLeyz4fnPGXFYva2rU99G-QcXySUPjwfEbyVSImzp1Gp-kxdx1ByylzRqfdv1twIb4AoYTcuclP0tvjBlnLelNlJlk"/>
+<div class="absolute top-4 left-4 bg-white/90 backdrop-blur px-3 py-1 rounded-full text-[10px] font-bold text-primary flex items-center gap-1">
+<span class="material-symbols-outlined text-sm">auto_awesome</span>
+                        AUTO-ENROLLED
+                    </div>
+</div>
+<div class="p-6">
+<div class="flex justify-between items-start mb-4">
+<div>
+<span class="font-label-caps text-label-caps text-primary uppercase">General Education</span>
+<h3 class="font-title-lg text-title-lg text-on-surface">World History II</h3>
+</div>
+<span class="bg-surface-variant text-on-surface-variant px-3 py-1 rounded-lg font-label-caps text-[10px]">NEW START</span>
+</div>
+<div class="space-y-4">
+<div class="flex justify-between items-end">
+<span class="font-body-sm text-body-sm text-on-surface-variant">Course Progress</span>
+<span class="font-title-lg text-outline">12%</span>
+</div>
+<div class="relative w-full h-3 bg-surface-container rounded-full overflow-hidden">
+<div class="absolute top-0 left-0 h-full bg-primary rounded-full shadow-[0px_0px_10px_rgba(37,99,235,0.5)]" style="width: 12%;"></div>
+</div>
+<p class="text-[11px] text-on-surface-variant italic">Next up: The Industrial Revolution and Its Global Impact</p>
+</div>
+<button class="w-full mt-6 bg-primary text-on-primary py-3 rounded-xl font-label-caps hover:bg-primary-container transition-all flex items-center justify-center gap-2">
+                        START UNIT 2
+                        <span class="material-symbols-outlined text-sm">play_circle</span>
+</button>
+</div>
+</div>
+<!-- Course Card 4: Biology (Active) -->
+<div class="bg-white rounded-2xl overflow-hidden border border-gray-100 shadow-[0px_10px_30px_rgba(37,99,235,0.05)] hover:-translate-y-2 transition-transform duration-300">
+<div class="relative h-48 w-full overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="Microscopic view of vibrant green plant cells with visible structures and bright backlighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAC8ptnEgUWq-dEVmubt2BMpGNOiiwgy1V5rl67GaS__0FZ4PG4T3nc8PBxOikkoazRfg1QYnKkNvofGeplq84YVkh_RHyPnN94RacTQ32RTtLNI9acG1hDjYGZyco7hz3oo5SMpZRgAEW_JUbjSQxyyQ5sI8d9qy5roWgKqfhcAul2Xw_KAe1nhRRxqA6QDj_Kak1g--kiPIUtWVwVdJ_TxIkI12owv4jk5LUHvI-E9AzWeRsmHQvgQ9xtHrvbmIeQM_j654RBue5o"/>
+<div class="absolute top-4 left-4 bg-white/90 backdrop-blur px-3 py-1 rounded-full text-[10px] font-bold text-primary flex items-center gap-1">
+<span class="material-symbols-outlined text-sm">auto_awesome</span>
+                        AUTO-ENROLLED
+                    </div>
+</div>
+<div class="p-6">
+<div class="flex justify-between items-start mb-4">
+<div>
+<span class="font-label-caps text-label-caps text-primary uppercase">Natural Science</span>
+<h3 class="font-title-lg text-title-lg text-on-surface">Biology Grade 11</h3>
+</div>
+<span class="bg-primary-container/10 text-primary px-3 py-1 rounded-lg font-label-caps text-[10px]">IN PROGRESS</span>
+</div>
+<div class="space-y-4">
+<div class="flex justify-between items-end">
+<span class="font-body-sm text-body-sm text-on-surface-variant">Course Progress</span>
+<span class="font-title-lg text-primary">82%</span>
+</div>
+<div class="relative w-full h-3 bg-surface-container rounded-full overflow-hidden">
+<div class="absolute top-0 left-0 h-full bg-primary rounded-full shadow-[0px_0px_10px_rgba(37,99,235,0.5)]" style="width: 82%;"></div>
+</div>
+<div class="flex items-center gap-2 text-on-secondary-container">
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">timer</span>
+<span class="text-[11px] font-medium">Assignment due in 2 days</span>
+</div>
+</div>
+<button class="w-full mt-6 bg-primary text-on-primary py-3 rounded-xl font-label-caps hover:bg-primary-container transition-all flex items-center justify-center gap-2">
+                        CONTINUE LEARNING
+                        <span class="material-symbols-outlined text-sm">arrow_forward</span>
+</button>
+</div>
+</div>
+<!-- Empty State / Add Course Placeholder -->
+<div class="bg-blue-50/50 border-2 border-dashed border-primary-container/30 rounded-2xl p-8 flex flex-col items-center justify-center text-center">
+<div class="w-16 h-16 bg-white rounded-full flex items-center justify-center shadow-sm mb-4">
+<span class="material-symbols-outlined text-primary text-3xl">add_circle</span>
+</div>
+<h3 class="font-title-lg text-title-lg text-on-surface mb-2">Want to learn more?</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mb-6">Explore our elective courses to boost your university application profile.</p>
+<button class="bg-white border-2 border-primary text-primary px-6 py-2 rounded-xl font-label-caps hover:bg-primary hover:text-on-primary transition-all">
+                    BROWSE ELECTIVES
+                </button>
+</div>
+</div>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-4 py-3 pb-safe bg-white/90 dark:bg-gray-900/90 backdrop-blur-md border-t border-gray-100 dark:border-gray-800 shadow-[0px_-10px_30px_rgba(37,99,235,0.1)]">
+<a class="flex flex-col items-center justify-center text-gray-400 dark:text-gray-500 hover:text-blue-500 transition-transform duration-200 active:translate-y-[-2px]" href="#">
+<span class="material-symbols-outlined">home</span>
+<span class="font-lexend text-[10px] font-semibold uppercase tracking-wider">Home</span>
+</a>
+<a class="flex flex-col items-center justify-center text-blue-600 dark:text-blue-400 bg-blue-50/50 dark:bg-blue-900/20 rounded-xl px-3 py-1 transition-transform duration-200 active:translate-y-[-2px]" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">menu_book</span>
+<span class="font-lexend text-[10px] font-semibold uppercase tracking-wider">Courses</span>
+</a>
+<a class="flex flex-col items-center justify-center text-gray-400 dark:text-gray-500 hover:text-blue-500 transition-transform duration-200 active:translate-y-[-2px]" href="#">
+<span class="material-symbols-outlined">insights</span>
+<span class="font-lexend text-[10px] font-semibold uppercase tracking-wider">Progress</span>
+</a>
+<a class="flex flex-col items-center justify-center text-gray-400 dark:text-gray-500 hover:text-blue-500 transition-transform duration-200 active:translate-y-[-2px]" href="#">
+<span class="material-symbols-outlined">groups</span>
+<span class="font-lexend text-[10px] font-semibold uppercase tracking-wider">Community</span>
+</a>
+</nav>
+<!-- FAB -->
+<button class="fixed right-6 bottom-24 bg-primary-container text-on-primary-container w-14 h-14 rounded-full shadow-lg flex items-center justify-center active:scale-95 transition-all z-40">
+<span class="material-symbols-outlined text-2xl">chat_bubble</span>
+</button>
+</body></html>

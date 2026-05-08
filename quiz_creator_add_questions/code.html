@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Quiz Studio - Create Questions</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@300;400;500;600;700;800&amp;family=Inter:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-primary-fixed-variant": "#003ea8",
+                        "primary": "#004ac6",
+                        "on-secondary": "#ffffff",
+                        "surface-container-lowest": "#ffffff",
+                        "on-secondary-fixed-variant": "#005236",
+                        "inverse-on-surface": "#eaf1ff",
+                        "error-container": "#ffdad6",
+                        "on-secondary-fixed": "#002113",
+                        "on-primary-container": "#eeefff",
+                        "background": "#f8f9ff",
+                        "surface-container-low": "#eff4ff",
+                        "on-tertiary": "#ffffff",
+                        "primary-fixed": "#dbe1ff",
+                        "surface-dim": "#cbdbf5",
+                        "on-primary": "#ffffff",
+                        "secondary-fixed-dim": "#4edea3",
+                        "on-error-container": "#93000a",
+                        "surface-container-high": "#dce9ff",
+                        "primary-container": "#2563eb",
+                        "surface-variant": "#d3e4fe",
+                        "secondary-container": "#6cf8bb",
+                        "tertiary-container": "#996100",
+                        "on-surface": "#0b1c30",
+                        "inverse-primary": "#b4c5ff",
+                        "on-primary-fixed": "#00174b",
+                        "on-tertiary-fixed": "#2a1700",
+                        "on-secondary-container": "#00714d",
+                        "outline-variant": "#c3c6d7",
+                        "tertiary-fixed": "#ffddb8",
+                        "surface-tint": "#0053db",
+                        "surface-bright": "#f8f9ff",
+                        "on-error": "#ffffff",
+                        "tertiary": "#784b00",
+                        "tertiary-fixed-dim": "#ffb95f",
+                        "on-surface-variant": "#434655",
+                        "surface-container-highest": "#d3e4fe",
+                        "on-tertiary-container": "#ffeedd",
+                        "secondary": "#006c49",
+                        "error": "#ba1a1a",
+                        "on-tertiary-fixed-variant": "#653e00",
+                        "surface": "#f8f9ff",
+                        "inverse-surface": "#213145",
+                        "surface-container": "#e5eeff",
+                        "secondary-fixed": "#6ffbbe",
+                        "outline": "#737686",
+                        "primary-fixed-dim": "#b4c5ff",
+                        "on-background": "#0b1c30"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "sm": "12px",
+                        "xs": "4px",
+                        "base": "8px",
+                        "xl": "80px",
+                        "lg": "48px",
+                        "md": "24px",
+                        "gutter": "24px",
+                        "container-max": "1280px"
+                    },
+                    "fontFamily": {
+                        "body-base": ["Inter"],
+                        "label-caps": ["Inter"],
+                        "display-lg": ["Lexend"],
+                        "headline-md": ["Lexend"],
+                        "body-sm": ["Inter"],
+                        "title-lg": ["Lexend"]
+                    },
+                    "fontSize": {
+                        "body-base": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                        "label-caps": ["12px", {"lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                        "display-lg": ["48px", {"lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                        "headline-md": ["32px", {"lineHeight": "40px", "fontWeight": "600"}],
+                        "body-sm": ["14px", {"lineHeight": "20px", "fontWeight": "400"}],
+                        "title-lg": ["20px", {"lineHeight": "28px", "fontWeight": "500"}]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body {
+            -webkit-tap-highlight-color: transparent;
+        }
+        .custom-scrollbar::-webkit-scrollbar {
+            width: 4px;
+        }
+        .custom-scrollbar::-webkit-scrollbar-track {
+            background: transparent;
+        }
+        .custom-scrollbar::-webkit-scrollbar-thumb {
+            background: #d3e4fe;
+            border-radius: 10px;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background font-body-base text-on-background min-h-screen flex flex-col">
+<!-- Top AppBar (JSON Content) -->
+<header class="bg-white dark:bg-gray-900 border-b border-gray-100 dark:border-gray-800 shadow-[0px_10px_30px_rgba(37,99,235,0.08)] sticky top-0 z-50 flex justify-between items-center w-full px-6 py-4">
+<div class="flex items-center gap-4">
+<button class="active:scale-95 duration-150 p-2 hover:bg-blue-50 dark:hover:bg-blue-900/30 rounded-full transition-colors text-primary">
+<span class="material-symbols-outlined" data-icon="arrow_back">arrow_back</span>
+</button>
+<h1 class="text-xl font-extrabold text-blue-600 dark:text-blue-400 font-lexend tracking-tight">Quiz Studio</h1>
+</div>
+<div class="w-10 h-10 rounded-full overflow-hidden border-2 border-primary-container">
+<img alt="Teacher Profile" class="w-full h-full object-cover" data-alt="Professional portrait of a teacher in business casual attire with a friendly expression in a modern bright office" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDtfBrj3_SQlBFi9XoYHMsn_ia1z9L9lNYGMwf_8N0TSUxTf-TN4BQexdvC08-E6fP5aXx48rsAOzEU3ERR6lSpsdt47c6_y41vyTVaBTx0C1aiDy3JuD2dGuS-0x5hGc-aXaOvoevLXsF89-_YXola2NpNU3CkPyJInLVJjQXa7pZq7f4GYEeUpcmPVixxvEFfcteH8ecwi_cFi5EBvQnFN6LNabOu9Om-tBEPmFfd8mW3UM5GeNji0HCqSYBWQ-Dxe-yns9N4DBJl"/>
+</div>
+</header>
+<!-- Main Canvas -->
+<main class="flex-1 overflow-y-auto px-gutter py-sm max-w-lg mx-auto w-full pb-32">
+<!-- Progress Indicator -->
+<div class="mb-md">
+<div class="flex justify-between items-end mb-xs">
+<span class="font-title-lg text-primary text-title-lg font-lexend">Step 2 of 3</span>
+<span class="font-label-caps text-on-surface-variant text-label-caps">Questions</span>
+</div>
+<div class="h-2 w-full bg-surface-container-highest rounded-full overflow-hidden">
+<div class="h-full bg-primary-container w-[66%] relative">
+<div class="absolute right-0 top-0 h-full w-4 bg-white/30 blur-sm"></div>
+</div>
+</div>
+</div>
+<!-- Quiz Info Summary Card -->
+<div class="bg-surface-container-low border border-outline-variant p-md rounded-xl mb-md shadow-sm flex items-center gap-md">
+<div class="bg-primary-container text-white p-sm rounded-lg flex items-center justify-center">
+<span class="material-symbols-outlined" data-icon="science">science</span>
+</div>
+<div>
+<h2 class="font-lexend font-bold text-on-surface">Physics - Unit 4</h2>
+<p class="text-body-sm text-on-surface-variant flex items-center gap-1">
+<span class="material-symbols-outlined text-[18px]" data-icon="list_alt">list_alt</span>
+                    10 Questions added
+                </p>
+</div>
+</div>
+<!-- Question List Container -->
+<div class="space-y-md">
+<!-- Existing Question (Collapsed Style) -->
+<div class="bg-white border border-gray-100 p-md rounded-xl shadow-sm flex justify-between items-center group hover:border-primary-container transition-all">
+<div class="flex items-start gap-sm">
+<span class="font-lexend font-bold text-primary-container">01</span>
+<p class="font-medium text-on-surface line-clamp-1">Define Newton's First Law of Motion...</p>
+</div>
+<button class="text-on-surface-variant hover:text-primary">
+<span class="material-symbols-outlined" data-icon="expand_more">expand_more</span>
+</button>
+</div>
+<!-- Active Question (Expanded/Editing Style) -->
+<div class="bg-white border-2 border-primary-container p-md rounded-xl shadow-[0px_10px_30px_rgba(37,99,235,0.1)] relative">
+<div class="flex justify-between items-center mb-md">
+<div class="flex items-center gap-sm">
+<span class="bg-primary-container text-white px-3 py-1 rounded-full font-bold text-sm">02</span>
+<span class="font-lexend font-bold text-on-surface">Edit Question</span>
+</div>
+<div class="flex items-center gap-2">
+<span class="text-body-sm font-semibold text-primary">5 Points</span>
+<button class="text-error">
+<span class="material-symbols-outlined" data-icon="delete">delete</span>
+</button>
+</div>
+</div>
+<!-- Question Input -->
+<div class="mb-md">
+<label class="font-label-caps text-on-surface-variant block mb-xs">Question Text</label>
+<textarea class="w-full border border-outline-variant rounded-lg p-sm font-body-base focus:ring-2 focus:ring-primary-container focus:border-primary-container outline-none min-h-[80px]" placeholder="e.g., What is the speed of light?"></textarea>
+</div>
+<!-- Answer Options -->
+<div class="space-y-sm mb-md">
+<label class="font-label-caps text-on-surface-variant block">Answer Options</label>
+<!-- Option A -->
+<div class="flex items-center gap-sm group">
+<div class="relative flex items-center justify-center">
+<input checked="" class="w-6 h-6 text-primary focus:ring-primary-container border-outline-variant" name="correct" type="radio"/>
+</div>
+<input class="flex-1 border-b border-outline-variant py-xs focus:border-primary outline-none text-body-base" type="text" value="299,792,458 m/s"/>
+<span class="material-symbols-outlined text-secondary" data-icon="check_circle" data-weight="fill" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+</div>
+<!-- Option B -->
+<div class="flex items-center gap-sm group">
+<div class="relative flex items-center justify-center">
+<input class="w-6 h-6 text-primary focus:ring-primary-container border-outline-variant" name="correct" type="radio"/>
+</div>
+<input class="flex-1 border-b border-outline-variant py-xs focus:border-primary outline-none text-body-base" placeholder="Add option..." type="text"/>
+<button class="text-outline hover:text-secondary">
+<span class="material-symbols-outlined" data-icon="circle">circle</span>
+</button>
+</div>
+<!-- Option C -->
+<div class="flex items-center gap-sm group">
+<div class="relative flex items-center justify-center">
+<input class="w-6 h-6 text-primary focus:ring-primary-container border-outline-variant" name="correct" type="radio"/>
+</div>
+<input class="flex-1 border-b border-outline-variant py-xs focus:border-primary outline-none text-body-base" placeholder="Add option..." type="text"/>
+<button class="text-outline hover:text-secondary">
+<span class="material-symbols-outlined" data-icon="circle">circle</span>
+</button>
+</div>
+<!-- Option D -->
+<div class="flex items-center gap-sm group">
+<div class="relative flex items-center justify-center">
+<input class="w-6 h-6 text-primary focus:ring-primary-container border-outline-variant" name="correct" type="radio"/>
+</div>
+<input class="flex-1 border-b border-outline-variant py-xs focus:border-primary outline-none text-body-base" placeholder="Add option..." type="text"/>
+<button class="text-outline hover:text-secondary">
+<span class="material-symbols-outlined" data-icon="circle">circle</span>
+</button>
+</div>
+</div>
+<!-- Metadata Row -->
+<div class="flex justify-between items-center pt-md border-t border-gray-100">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-on-surface-variant" data-icon="settings">settings</span>
+<span class="text-body-sm text-on-surface-variant">Multiple Choice</span>
+</div>
+<div class="flex items-center gap-2 bg-surface-container rounded-lg px-3 py-1">
+<span class="text-body-sm font-semibold">Points:</span>
+<input class="w-12 bg-transparent border-none p-0 text-center font-bold text-primary focus:ring-0" type="number" value="5"/>
+</div>
+</div>
+</div>
+<!-- Add Button -->
+<button class="w-full py-md border-2 border-dashed border-primary-container/30 rounded-xl flex flex-col items-center justify-center gap-2 text-primary-container hover:bg-primary-container/5 transition-all">
+<span class="material-symbols-outlined text-4xl" data-icon="add_circle">add_circle</span>
+<span class="font-lexend font-bold text-lg">Add Question</span>
+</button>
+</div>
+</main>
+<!-- Footer Controls -->
+<footer class="fixed bottom-0 left-0 w-full bg-white dark:bg-gray-900 border-t border-gray-100 dark:border-gray-800 p-gutter shadow-[0_-4px_20px_rgba(0,0,0,0.05)] z-50">
+<div class="max-w-lg mx-auto grid grid-cols-2 gap-md">
+<button class="py-3 border-2 border-primary-container text-primary-container font-lexend font-bold rounded-lg active:scale-95 duration-150 hover:bg-blue-50 transition-colors">
+                Preview
+            </button>
+<button class="py-3 bg-primary-container text-white font-lexend font-bold rounded-lg active:scale-95 duration-150 shadow-lg shadow-blue-500/30 hover:opacity-90 transition-opacity">
+                Save &amp; Continue
+            </button>
+</div>
+<!-- Safe area padding for mobile -->
+<div class="h-safe-area pb-4"></div>
+</footer>
+<!-- Bottom Nav (Contextually Hiding for focused task, but present in shell definitions) -->
+<!-- Suppressed as per "Contextual State & Identity" for focused journeys like creation -->
+</body></html>

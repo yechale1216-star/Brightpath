@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@300;400;500;600;700;800&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "tertiary-fixed": "#ffddb8",
+                        "inverse-surface": "#213145",
+                        "on-secondary-fixed-variant": "#005236",
+                        "on-secondary": "#ffffff",
+                        "inverse-on-surface": "#eaf1ff",
+                        "primary": "#004ac6",
+                        "on-primary": "#ffffff",
+                        "primary-fixed-dim": "#b4c5ff",
+                        "on-primary-fixed-variant": "#003ea8",
+                        "on-error-container": "#93000a",
+                        "tertiary": "#784b00",
+                        "on-background": "#0b1c30",
+                        "on-surface": "#0b1c30",
+                        "surface": "#f8f9ff",
+                        "outline-variant": "#c3c6d7",
+                        "on-primary-container": "#eeefff",
+                        "error": "#ba1a1a",
+                        "surface-container-low": "#eff4ff",
+                        "outline": "#737686",
+                        "on-tertiary-container": "#ffeedd",
+                        "surface-tint": "#0053db",
+                        "on-primary-fixed": "#00174b",
+                        "on-tertiary-fixed": "#2a1700",
+                        "inverse-primary": "#b4c5ff",
+                        "background": "#f8f9ff",
+                        "surface-bright": "#f8f9ff",
+                        "error-container": "#ffdad6",
+                        "surface-dim": "#cbdbf5",
+                        "surface-container-highest": "#d3e4fe",
+                        "tertiary-fixed-dim": "#ffb95f",
+                        "secondary-container": "#6cf8bb",
+                        "primary-fixed": "#dbe1ff",
+                        "on-surface-variant": "#434655",
+                        "surface-container": "#e5eeff",
+                        "secondary-fixed": "#6ffbbe",
+                        "tertiary-container": "#996100",
+                        "secondary-fixed-dim": "#4edea3",
+                        "secondary": "#006c49",
+                        "surface-variant": "#d3e4fe",
+                        "on-secondary-container": "#00714d",
+                        "on-tertiary": "#ffffff",
+                        "on-error": "#ffffff",
+                        "primary-container": "#2563eb",
+                        "on-tertiary-fixed-variant": "#653e00",
+                        "surface-container-lowest": "#ffffff",
+                        "on-secondary-fixed": "#002113",
+                        "surface-container-high": "#dce9ff"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "md": "24px",
+                        "sm": "12px",
+                        "container-max": "1280px",
+                        "gutter": "24px",
+                        "base": "8px",
+                        "xs": "4px",
+                        "lg": "48px",
+                        "xl": "80px"
+                    },
+                    "fontFamily": {
+                        "headline-md": ["Lexend"],
+                        "display-lg": ["Lexend"],
+                        "label-caps": ["Inter"],
+                        "body-sm": ["Inter"],
+                        "title-lg": ["Lexend"],
+                        "body-base": ["Inter"]
+                    },
+                    "fontSize": {
+                        "headline-md": ["32px", {"lineHeight": "40px", "fontWeight": "600"}],
+                        "display-lg": ["48px", {"lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                        "label-caps": ["12px", {"lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                        "body-sm": ["14px", {"lineHeight": "20px", "fontWeight": "400"}],
+                        "title-lg": ["20px", {"lineHeight": "28px", "fontWeight": "500"}],
+                        "body-base": ["16px", {"lineHeight": "24px", "fontWeight": "400"}]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .formula-font { font-family: 'serif'; font-style: italic; }
+        ::-webkit-scrollbar { display: none; }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background font-body-base text-on-surface">
+<!-- Top AppBar Component -->
+<header class="bg-white dark:bg-gray-900 border-b border-gray-100 dark:border-gray-800 shadow-sm docked full-width top-0 fixed top-0 left-0 w-full z-50 flex items-center justify-between px-4 py-2 w-full">
+<div class="flex items-center gap-3">
+<button class="active:scale-95 duration-200 hover:bg-gray-50 dark:hover:bg-gray-800 transition-colors p-2 rounded-full">
+<span class="material-symbols-outlined text-blue-600 dark:text-blue-400">arrow_back</span>
+</button>
+<h1 class="font-lexend font-semibold text-lg text-on-surface">Biology Grade 11</h1>
+</div>
+<button class="active:scale-95 duration-200 hover:bg-gray-50 dark:hover:bg-gray-800 transition-colors p-2 rounded-full">
+<span class="material-symbols-outlined text-gray-500 dark:text-gray-400">more_vert</span>
+</button>
+</header>
+<!-- Tab Navigation -->
+<nav class="fixed top-14 left-0 w-full bg-white z-40 border-b border-outline-variant flex justify-around items-end pt-4">
+<div class="flex flex-col items-center px-6 pb-2 text-gray-400 font-headline-md text-sm cursor-pointer">
+<span>Videos</span>
+</div>
+<div class="flex flex-col items-center px-6 pb-2 text-primary border-b-2 border-primary font-headline-md text-sm font-semibold cursor-pointer">
+<span>Notes</span>
+</div>
+<div class="flex flex-col items-center px-6 pb-2 text-gray-400 font-headline-md text-sm cursor-pointer">
+<span>Quizzes</span>
+</div>
+</nav>
+<!-- Main Content Canvas -->
+<main class="pt-32 pb-24 px-4 max-w-2xl mx-auto space-y-6">
+<!-- Lesson Title Section -->
+<header class="space-y-2">
+<div class="flex items-center gap-2 text-primary font-label-caps uppercase">
+<span class="material-symbols-outlined text-sm">auto_stories</span>
+<span>Unit 4: Thermodynamics</span>
+</div>
+<h2 class="font-headline-md text-headline-md text-on-surface tracking-tight">The First Law of Thermodynamics</h2>
+<div class="flex items-center gap-3 py-2">
+<div class="flex items-center gap-1 bg-secondary-container text-on-secondary-container px-2 py-0.5 rounded-full text-xs font-medium">
+<span class="material-symbols-outlined text-xs">timer</span>
+<span>12 min read</span>
+</div>
+<div class="flex items-center gap-1 bg-surface-container text-on-surface-variant px-2 py-0.5 rounded-full text-xs font-medium">
+<span class="material-symbols-outlined text-xs" data-weight="fill" style="font-variation-settings: 'FILL' 1;">star</span>
+<span>High Importance</span>
+</div>
+</div>
+</header>
+<!-- Lesson Intro Image -->
+<div class="rounded-xl overflow-hidden shadow-lg aspect-video relative group">
+<img class="w-full h-full object-cover" data-alt="Abstract 3D visualization of thermal energy particles vibrating in high-velocity motion with orange and blue heat mapping" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBWmvaxqt3e3E5PMLac8xYcXo7n25Sse0IsiZME-jJzHJhQdlVD3K7aqn3-cxDW2Qgg7B-HN3M4AZ3S6gODC_6zaS-Sx3zd4QnsuDs-cKJtQzySZzUzGdPUUGVOvN0SwVofyCHcbjKx5OL5TePUTcS0JXcz-VA9iDbeZhxtAO-PrCvS2iozUrDd0-ZFMISKNOdqPDS1trDxIG0mdlWdA0_GtveWQL6T-qyPsCANH63XsYzAlLdiHkS7rEHz86wjzD2aE2X97tVJ0aQw"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/40 to-transparent"></div>
+</div>
+<!-- Main Lesson Text -->
+<section class="space-y-4 leading-relaxed">
+<h3 class="font-headline-md text-title-lg text-on-surface">Overview</h3>
+<p class="font-body-base text-on-surface-variant">
+                The First Law of Thermodynamics is a version of the law of conservation of energy, adapted for thermodynamic processes. It states that energy can neither be created nor destroyed in an isolated system; it can only be converted from one form to another.
+            </p>
+<p class="font-body-base text-on-surface-variant">
+                When heat is added to a system, it can be used to change the internal energy of the system or to do work on its surroundings. This fundamental principle governs how heat engines, refrigerators, and even biological cells operate.
+            </p>
+</section>
+<!-- Key Formulas Card (High-Tech Style) -->
+<section class="bg-primary-container text-on-primary-container p-6 rounded-2xl shadow-[0px_10px_30px_rgba(37,99,235,0.15)] space-y-4">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined">functions</span>
+<h3 class="font-headline-md text-title-lg">Key Formulas</h3>
+</div>
+<div class="bg-white/10 backdrop-blur-sm rounded-xl p-5 flex flex-col items-center justify-center space-y-2 border border-white/20">
+<div class="formula-font text-2xl font-semibold tracking-widest">
+                    ΔU = Q - W
+                </div>
+<div class="text-[10px] uppercase font-label-caps opacity-80 tracking-widest">
+                    The First Law Equation
+                </div>
+</div>
+<div class="grid grid-cols-1 gap-2 text-sm">
+<div class="flex justify-between items-center px-2">
+<span class="font-medium">ΔU</span>
+<span class="opacity-80">Change in Internal Energy</span>
+</div>
+<div class="w-full h-px bg-white/10"></div>
+<div class="flex justify-between items-center px-2">
+<span class="font-medium">Q</span>
+<span class="opacity-80">Net Heat Transfer</span>
+</div>
+<div class="w-full h-px bg-white/10"></div>
+<div class="flex justify-between items-center px-2">
+<span class="font-medium">W</span>
+<span class="opacity-80">Work Done by the System</span>
+</div>
+</div>
+</section>
+<!-- Summary Section -->
+<section class="space-y-3">
+<h3 class="font-headline-md text-title-lg text-on-surface">Summary</h3>
+<ul class="space-y-3">
+<li class="flex gap-3">
+<span class="material-symbols-outlined text-primary text-base mt-1">check_circle</span>
+<span class="font-body-base text-on-surface-variant">Energy transfer occurs through heat and work.</span>
+</li>
+<li class="flex gap-3">
+<span class="material-symbols-outlined text-primary text-base mt-1">check_circle</span>
+<span class="font-body-base text-on-surface-variant">Internal energy is a state function, independent of the path taken.</span>
+</li>
+<li class="flex gap-3">
+<span class="material-symbols-outlined text-primary text-base mt-1">check_circle</span>
+<span class="font-body-base text-on-surface-variant">The law applies to all closed and isolated systems.</span>
+</li>
+</ul>
+</section>
+<!-- Downloadable Resources -->
+<section class="space-y-4">
+<h3 class="font-headline-md text-title-lg text-on-surface">Resources</h3>
+<div class="grid grid-cols-1 gap-3">
+<div class="flex items-center justify-between p-4 bg-white border border-outline-variant rounded-xl hover:bg-gray-50 transition-colors cursor-pointer group">
+<div class="flex items-center gap-4">
+<div class="w-10 h-10 bg-error-container text-error flex items-center justify-center rounded-lg">
+<span class="material-symbols-outlined">picture_as_pdf</span>
+</div>
+<div>
+<div class="font-headline-md text-sm font-semibold">Lesson_Notes_Unit4.pdf</div>
+<div class="font-body-sm text-xs text-on-surface-variant">4.2 MB • Detailed Explanations</div>
+</div>
+</div>
+<span class="material-symbols-outlined text-outline group-hover:text-primary transition-colors">download</span>
+</div>
+<div class="flex items-center justify-between p-4 bg-white border border-outline-variant rounded-xl hover:bg-gray-50 transition-colors cursor-pointer group">
+<div class="flex items-center gap-4">
+<div class="w-10 h-10 bg-secondary-container text-on-secondary-container flex items-center justify-center rounded-lg">
+<span class="material-symbols-outlined">calculate</span>
+</div>
+<div>
+<div class="font-headline-md text-sm font-semibold">Formula_Cheat_Sheet.png</div>
+<div class="font-body-sm text-xs text-on-surface-variant">1.1 MB • Quick Reference</div>
+</div>
+</div>
+<span class="material-symbols-outlined text-outline group-hover:text-primary transition-colors">download</span>
+</div>
+</div>
+</section>
+</main>
+<!-- BottomNavBar Component -->
+<nav class="fixed bottom-0 left-0 w-full z-50 bg-white/90 dark:bg-gray-900/90 backdrop-blur-md border-t border-gray-100 dark:border-gray-800 shadow-[0px_-10px_30px_rgba(37,99,235,0.08)] rounded-t-2xl flex justify-around items-center px-4 pb-safe pt-2">
+<a class="flex flex-col items-center justify-center text-gray-400 dark:text-gray-500 px-4 py-1.5 active:scale-90 transition-transform duration-150" href="#">
+<span class="material-symbols-outlined">home</span>
+<span class="font-lexend text-[10px] font-medium mt-1">Home</span>
+</a>
+<a class="flex flex-col items-center justify-center bg-blue-50 dark:bg-blue-900/30 text-blue-600 dark:text-blue-400 rounded-2xl px-4 py-1.5 active:scale-90 transition-transform duration-150" href="#">
+<span class="material-symbols-outlined" data-weight="fill" style="font-variation-settings: 'FILL' 1;">menu_book</span>
+<span class="font-lexend text-[10px] font-medium mt-1">Lessons</span>
+</a>
+<a class="flex flex-col items-center justify-center text-gray-400 dark:text-gray-500 px-4 py-1.5 active:scale-90 transition-transform duration-150" href="#">
+<span class="material-symbols-outlined">local_fire_department</span>
+<span class="font-lexend text-[10px] font-medium mt-1">Streaks</span>
+</a>
+<a class="flex flex-col items-center justify-center text-gray-400 dark:text-gray-500 px-4 py-1.5 active:scale-90 transition-transform duration-150" href="#">
+<span class="material-symbols-outlined">person</span>
+<span class="font-lexend text-[10px] font-medium mt-1">Account</span>
+</a>
+</nav>
+</body></html>

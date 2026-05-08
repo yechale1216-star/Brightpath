@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Student Profile | Ethiopian Scholar Tech</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@300;400;500;600;700;800;900&amp;family=Inter:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .achievement-card:hover .badge-glow {
+            opacity: 1;
+        }
+    </style>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "secondary": "#006c49",
+                      "surface-container": "#e5eeff",
+                      "on-secondary": "#ffffff",
+                      "secondary-fixed": "#6ffbbe",
+                      "secondary-container": "#6cf8bb",
+                      "on-primary-container": "#eeefff",
+                      "outline-variant": "#c3c6d7",
+                      "on-surface-variant": "#434655",
+                      "inverse-surface": "#213145",
+                      "primary": "#004ac6",
+                      "surface-dim": "#cbdbf5",
+                      "on-tertiary": "#ffffff",
+                      "background": "#f8f9ff",
+                      "surface-container-highest": "#d3e4fe",
+                      "tertiary-container": "#996100",
+                      "secondary-fixed-dim": "#4edea3",
+                      "on-primary-fixed-variant": "#003ea8",
+                      "outline": "#737686",
+                      "primary-container": "#2563eb",
+                      "inverse-primary": "#b4c5ff",
+                      "on-error": "#ffffff",
+                      "tertiary-fixed": "#ffddb8",
+                      "surface-container-high": "#dce9ff",
+                      "primary-fixed-dim": "#b4c5ff",
+                      "error-container": "#ffdad6",
+                      "surface-container-low": "#eff4ff",
+                      "on-primary-fixed": "#00174b",
+                      "on-tertiary-fixed": "#2a1700",
+                      "on-surface": "#0b1c30",
+                      "error": "#ba1a1a",
+                      "surface-tint": "#0053db",
+                      "on-tertiary-container": "#ffeedd",
+                      "on-secondary-fixed-variant": "#005236",
+                      "on-tertiary-fixed-variant": "#653e00",
+                      "surface-variant": "#d3e4fe",
+                      "surface-container-lowest": "#ffffff",
+                      "primary-fixed": "#dbe1ff",
+                      "inverse-on-surface": "#eaf1ff",
+                      "tertiary": "#784b00",
+                      "on-secondary-container": "#00714d",
+                      "on-error-container": "#93000a",
+                      "surface-bright": "#f8f9ff",
+                      "tertiary-fixed-dim": "#ffb95f",
+                      "on-primary": "#ffffff",
+                      "on-secondary-fixed": "#002113",
+                      "on-background": "#0b1c30",
+                      "surface": "#f8f9ff"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.25rem",
+                      "lg": "0.5rem",
+                      "xl": "0.75rem",
+                      "full": "9999px"
+              },
+              "spacing": {
+                      "xs": "4px",
+                      "xl": "80px",
+                      "lg": "48px",
+                      "gutter": "24px",
+                      "sm": "12px",
+                      "md": "24px",
+                      "container-max": "1280px",
+                      "base": "8px"
+              },
+              "fontFamily": {
+                      "body-base": ["Inter"],
+                      "body-sm": ["Inter"],
+                      "title-lg": ["Lexend"],
+                      "headline-md": ["Lexend"],
+                      "label-caps": ["Inter"],
+                      "display-lg": ["Lexend"]
+              },
+              "fontSize": {
+                      "body-base": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                      "body-sm": ["14px", {"lineHeight": "20px", "fontWeight": "400"}],
+                      "title-lg": ["20px", {"lineHeight": "28px", "fontWeight": "500"}],
+                      "headline-md": ["32px", {"lineHeight": "40px", "fontWeight": "600"}],
+                      "label-caps": ["12px", {"lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                      "display-lg": ["48px", {"lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "700"}]
+              }
+            },
+          },
+        }
+    </script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background font-body-base text-on-surface mb-24 md:mb-0">
+<!-- TopAppBar -->
+<header class="fixed top-0 z-50 w-full bg-white dark:bg-slate-900 border-b border-slate-100 dark:border-slate-800 shadow-[0px_10px_30px_rgba(37,99,235,0.08)]">
+<div class="flex justify-between items-center w-full px-6 h-16">
+<div class="flex items-center gap-4">
+<button class="active:scale-95 duration-200 hover:bg-blue-50 dark:hover:bg-blue-900/20 transition-colors p-2 rounded-full">
+<span class="material-symbols-outlined text-blue-600 dark:text-blue-400" data-icon="arrow_back">arrow_back</span>
+</button>
+<h1 class="font-lexend font-bold tracking-tight text-on-surface">Student Profile</h1>
+</div>
+<div class="flex items-center gap-2">
+<button class="active:scale-95 duration-200 hover:bg-blue-50 dark:hover:bg-blue-900/20 transition-colors p-2 rounded-full">
+<span class="material-symbols-outlined text-slate-500 dark:text-slate-400" data-icon="settings">settings</span>
+</button>
+</div>
+</div>
+</header>
+<main class="mt-16 max-w-container-max mx-auto px-gutter py-md">
+<!-- Hero Profile Section -->
+<section class="relative mb-md">
+<div class="bg-primary-container rounded-3xl p-md md:p-lg text-on-primary-container overflow-hidden relative shadow-lg">
+<!-- Background Decoration -->
+<div class="absolute top-0 right-0 w-64 h-64 bg-white/10 rounded-full -mr-20 -mt-20 blur-3xl"></div>
+<div class="absolute bottom-0 left-0 w-48 h-48 bg-tertiary/20 rounded-full -ml-10 -mb-10 blur-2xl"></div>
+<div class="relative flex flex-col md:flex-row items-center gap-md">
+<div class="relative">
+<div class="w-32 h-32 md:w-40 md:h-40 rounded-3xl overflow-hidden border-4 border-white/20 shadow-xl">
+<img alt="Abebe Balcha" class="w-full h-full object-cover" data-alt="confident young Ethiopian student with a warm smile, wearing a professional navy blue shirt, studio lighting, clean soft background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCWZxovct5XMxAlfKZlvQl3aVXketg2VRyHcDIQmoPffRdM_c1eIISxER5alrnKJzPcWZN9xoOtrg8Zj4_uECQvW95MWzNww4Q5GUPVs_zaXUZED6E_94XGijhaQp9N-wPjOCqb0NJrUQn02R4ocIP0hKAUXxeyCsnq7YD-wQNhZjF4C3wmTiJoT0gaAYahKoQr4x-2jGAvc5w907Yt6jk7mrjZINle1OSypCMN9dbtx45avM7yuoRK83L3Ljfc9mRx1EDOZbufD6iD"/>
+</div>
+<div class="absolute -bottom-2 -right-2 bg-secondary text-white p-2 rounded-xl shadow-lg border-2 border-primary-container">
+<span class="material-symbols-outlined text-sm" data-icon="edit" data-weight="fill" style="font-variation-settings: 'FILL' 1;">edit</span>
+</div>
+</div>
+<div class="text-center md:text-left">
+<h2 class="font-title-lg text-display-lg mb-xs">Abebe Balcha</h2>
+<div class="flex flex-wrap justify-center md:justify-start gap-sm items-center">
+<span class="bg-white/20 px-4 py-1 rounded-full text-body-sm font-medium backdrop-blur-md">Grade 11</span>
+<span class="bg-white/20 px-4 py-1 rounded-full text-body-sm font-medium backdrop-blur-md">Natural Science</span>
+<div class="flex items-center gap-1 text-tertiary-fixed">
+<span class="material-symbols-outlined text-sm" data-icon="verified" data-weight="fill" style="font-variation-settings: 'FILL' 1;">verified</span>
+<span class="text-label-caps uppercase">Scholar Tech Verified</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Stats Bento Grid -->
+<section class="grid grid-cols-2 md:grid-cols-4 gap-md mb-md">
+<div class="bg-white p-md rounded-2xl border border-slate-100 shadow-[0px_10px_30px_rgba(37,99,235,0.06)] flex flex-col items-center justify-center text-center">
+<span class="material-symbols-outlined text-primary mb-2 text-3xl" data-icon="stars" data-weight="fill" style="font-variation-settings: 'FILL' 1;">stars</span>
+<span class="text-headline-md font-bold text-primary">2,450</span>
+<span class="text-body-sm text-slate-500 font-medium">Total Points</span>
+</div>
+<div class="bg-white p-md rounded-2xl border border-slate-100 shadow-[0px_10px_30px_rgba(37,99,235,0.06)] flex flex-col items-center justify-center text-center">
+<span class="material-symbols-outlined text-secondary mb-2 text-3xl" data-icon="auto_stories" data-weight="fill" style="font-variation-settings: 'FILL' 1;">auto_stories</span>
+<span class="text-headline-md font-bold text-secondary">12</span>
+<span class="text-body-sm text-slate-500 font-medium">Courses Active</span>
+</div>
+<div class="bg-white p-md rounded-2xl border border-slate-100 shadow-[0px_10px_30px_rgba(37,99,235,0.06)] flex flex-col items-center justify-center text-center">
+<span class="material-symbols-outlined text-tertiary mb-2 text-3xl" data-icon="leaderboard" data-weight="fill" style="font-variation-settings: 'FILL' 1;">leaderboard</span>
+<span class="text-headline-md font-bold text-tertiary">#14</span>
+<span class="text-body-sm text-slate-500 font-medium">Global Rank</span>
+</div>
+<div class="bg-white p-md rounded-2xl border border-slate-100 shadow-[0px_10px_30px_rgba(37,99,235,0.06)] flex flex-col items-center justify-center text-center">
+<span class="material-symbols-outlined text-error mb-2 text-3xl" data-icon="local_fire_department" data-weight="fill" style="font-variation-settings: 'FILL' 1;">local_fire_department</span>
+<span class="text-headline-md font-bold text-error">7</span>
+<span class="text-body-sm text-slate-500 font-medium">Day Streak</span>
+</div>
+</section>
+<div class="grid grid-cols-1 lg:grid-cols-3 gap-md">
+<!-- Left Column: Activity & Achievements -->
+<div class="lg:col-span-2 space-y-md">
+<!-- Activity / Streak Section -->
+<section class="bg-white p-md rounded-2xl border border-slate-100 shadow-[0px_10px_30px_rgba(37,99,235,0.06)]">
+<div class="flex justify-between items-center mb-md">
+<h3 class="font-title-lg flex items-center gap-2">
+<span class="material-symbols-outlined text-primary" data-icon="calendar_month">calendar_month</span>
+                            Learning Activity
+                        </h3>
+<span class="text-body-sm text-slate-500">Last 30 Days</span>
+</div>
+<div class="grid grid-cols-7 md:grid-cols-10 gap-2">
+<!-- Simulated streak grid -->
+<div class="aspect-square bg-blue-100 rounded-lg"></div>
+<div class="aspect-square bg-blue-500 rounded-lg"></div>
+<div class="aspect-square bg-blue-200 rounded-lg"></div>
+<div class="aspect-square bg-blue-600 rounded-lg shadow-inner"></div>
+<div class="aspect-square bg-blue-400 rounded-lg"></div>
+<div class="aspect-square bg-slate-100 rounded-lg"></div>
+<div class="aspect-square bg-blue-300 rounded-lg"></div>
+<div class="aspect-square bg-blue-500 rounded-lg"></div>
+<div class="aspect-square bg-blue-700 rounded-lg"></div>
+<div class="aspect-square bg-blue-100 rounded-lg"></div>
+<div class="aspect-square bg-blue-400 rounded-lg"></div>
+<div class="aspect-square bg-blue-200 rounded-lg"></div>
+<div class="aspect-square bg-blue-600 rounded-lg"></div>
+<div class="aspect-square bg-blue-500 rounded-lg"></div>
+<div class="aspect-square bg-blue-800 rounded-lg"></div>
+<div class="aspect-square bg-blue-300 rounded-lg"></div>
+<div class="aspect-square bg-blue-100 rounded-lg"></div>
+<div class="aspect-square bg-blue-700 rounded-lg"></div>
+<div class="aspect-square bg-blue-400 rounded-lg"></div>
+<div class="aspect-square bg-blue-500 rounded-lg"></div>
+<div class="aspect-square bg-blue-200 rounded-lg"></div>
+<div class="aspect-square bg-blue-600 rounded-lg"></div>
+<div class="aspect-square bg-blue-300 rounded-lg"></div>
+<div class="aspect-square bg-blue-500 rounded-lg"></div>
+<div class="aspect-square bg-blue-100 rounded-lg"></div>
+<div class="aspect-square bg-blue-400 rounded-lg"></div>
+<div class="aspect-square bg-blue-700 rounded-lg"></div>
+<div class="aspect-square bg-blue-600 rounded-lg"></div>
+<div class="aspect-square bg-blue-500 rounded-lg"></div>
+<div class="aspect-square bg-blue-800 rounded-lg ring-2 ring-primary ring-offset-2"></div>
+</div>
+<div class="mt-md flex items-center justify-between p-sm bg-blue-50 rounded-xl border border-blue-100">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 bg-primary/10 rounded-lg flex items-center justify-center">
+<span class="material-symbols-outlined text-primary" data-icon="trending_up">trending_up</span>
+</div>
+<div>
+<p class="text-body-sm font-bold text-on-surface">Momentum is high!</p>
+<p class="text-[12px] text-slate-500">You've studied 15% more this week.</p>
+</div>
+</div>
+<button class="text-primary font-bold text-body-sm hover:underline">View Report</button>
+</div>
+</section>
+<!-- Achievements Section -->
+<section>
+<div class="flex justify-between items-center mb-sm">
+<h3 class="font-title-lg flex items-center gap-2">
+<span class="material-symbols-outlined text-tertiary" data-icon="military_tech">military_tech</span>
+                            Achievements
+                        </h3>
+<button class="text-primary font-bold text-body-sm">See All</button>
+</div>
+<div class="flex gap-md overflow-x-auto pb-4 -mx-gutter px-gutter scrollbar-hide">
+<!-- Achievement Card 1 -->
+<div class="achievement-card flex-shrink-0 w-40 bg-white p-md rounded-2xl border border-slate-100 shadow-sm text-center relative overflow-hidden transition-transform hover:-translate-y-1">
+<div class="badge-glow absolute inset-0 bg-primary/5 opacity-0 transition-opacity"></div>
+<div class="relative z-10">
+<div class="w-16 h-16 mx-auto mb-sm rounded-full bg-blue-50 flex items-center justify-center border-2 border-blue-100">
+<span class="material-symbols-outlined text-primary text-3xl" data-icon="engineering" data-weight="fill" style="font-variation-settings: 'FILL' 1;">engineering</span>
+</div>
+<h4 class="font-bold text-body-sm text-on-surface leading-tight">Mechanics Master</h4>
+<p class="text-[10px] text-slate-500 mt-1">Physics Grade 11</p>
+</div>
+</div>
+<!-- Achievement Card 2 -->
+<div class="achievement-card flex-shrink-0 w-40 bg-white p-md rounded-2xl border border-slate-100 shadow-sm text-center relative overflow-hidden transition-transform hover:-translate-y-1">
+<div class="badge-glow absolute inset-0 bg-secondary/5 opacity-0 transition-opacity"></div>
+<div class="relative z-10">
+<div class="w-16 h-16 mx-auto mb-sm rounded-full bg-emerald-50 flex items-center justify-center border-2 border-emerald-100">
+<span class="material-symbols-outlined text-secondary text-3xl" data-icon="bolt" data-weight="fill" style="font-variation-settings: 'FILL' 1;">bolt</span>
+</div>
+<h4 class="font-bold text-body-sm text-on-surface leading-tight">Speed Demon</h4>
+<p class="text-[10px] text-slate-500 mt-1">50 Quizzes Finished</p>
+</div>
+</div>
+<!-- Achievement Card 3 -->
+<div class="achievement-card flex-shrink-0 w-40 bg-white p-md rounded-2xl border border-slate-100 shadow-sm text-center relative overflow-hidden transition-transform hover:-translate-y-1">
+<div class="badge-glow absolute inset-0 bg-error/5 opacity-0 transition-opacity"></div>
+<div class="relative z-10">
+<div class="w-16 h-16 mx-auto mb-sm rounded-full bg-red-50 flex items-center justify-center border-2 border-red-100">
+<span class="material-symbols-outlined text-error text-3xl" data-icon="local_fire_department" data-weight="fill" style="font-variation-settings: 'FILL' 1;">local_fire_department</span>
+</div>
+<h4 class="font-bold text-body-sm text-on-surface leading-tight">7 Day Streak</h4>
+<p class="text-[10px] text-slate-500 mt-1">No missed days</p>
+</div>
+</div>
+<!-- Achievement Card 4 -->
+<div class="achievement-card flex-shrink-0 w-40 bg-white p-md rounded-2xl border border-slate-100 shadow-sm text-center relative overflow-hidden transition-transform hover:-translate-y-1 opacity-50 grayscale">
+<div class="relative z-10">
+<div class="w-16 h-16 mx-auto mb-sm rounded-full bg-slate-50 flex items-center justify-center border-2 border-slate-100">
+<span class="material-symbols-outlined text-slate-400 text-3xl" data-icon="lock" data-weight="fill" style="font-variation-settings: 'FILL' 1;">lock</span>
+</div>
+<h4 class="font-bold text-body-sm text-slate-500 leading-tight">Exam Hero</h4>
+<p class="text-[10px] text-slate-400 mt-1">Score 100% in Mid</p>
+</div>
+</div>
+</div>
+</section>
+</div>
+<!-- Right Column: Personal Info -->
+<aside class="space-y-md">
+<section class="bg-white p-md rounded-2xl border border-slate-100 shadow-[0px_10px_30px_rgba(37,99,235,0.06)]">
+<h3 class="font-title-lg mb-md flex items-center gap-2">
+<span class="material-symbols-outlined text-primary" data-icon="person_outline">person_outline</span>
+                        Personal Info
+                    </h3>
+<div class="space-y-md">
+<div>
+<label class="text-label-caps text-slate-500 mb-xs block">Email Address</label>
+<div class="relative">
+<input class="w-full bg-slate-50 border-slate-100 rounded-xl px-4 py-3 text-body-sm font-medium focus:ring-primary focus:border-primary transition-all" type="email" value="abebe.balcha@scholartech.et"/>
+<span class="material-symbols-outlined absolute right-4 top-3 text-slate-400 text-sm" data-icon="edit">edit</span>
+</div>
+</div>
+<div>
+<label class="text-label-caps text-slate-500 mb-xs block">School Name</label>
+<div class="relative">
+<input class="w-full bg-slate-50 border-slate-100 rounded-xl px-4 py-3 text-body-sm font-medium focus:ring-primary focus:border-primary transition-all" type="text" value="Menelik II Secondary School"/>
+<span class="material-symbols-outlined absolute right-4 top-3 text-slate-400 text-sm" data-icon="edit">edit</span>
+</div>
+</div>
+<div>
+<label class="text-label-caps text-slate-500 mb-xs block">Current Stream</label>
+<select class="w-full bg-slate-50 border-slate-100 rounded-xl px-4 py-3 text-body-sm font-medium focus:ring-primary focus:border-primary transition-all appearance-none">
+<option selected="" value="natural">Natural Science</option>
+<option value="social">Social Science</option>
+<option value="vocational">Vocational</option>
+</select>
+</div>
+<div class="pt-sm">
+<button class="w-full bg-primary text-white py-3 rounded-xl font-bold active:scale-95 transition-transform shadow-md shadow-primary/20">
+                                Save Profile Changes
+                            </button>
+<button class="w-full mt-sm border-2 border-slate-100 text-slate-500 py-3 rounded-xl font-bold hover:bg-slate-50 transition-colors">
+                                Change Password
+                            </button>
+</div>
+</div>
+</section>
+<section class="bg-gradient-to-br from-tertiary/10 to-orange-50 p-md rounded-2xl border border-orange-100">
+<div class="flex items-start gap-4">
+<div class="w-12 h-12 bg-white rounded-xl shadow-sm flex items-center justify-center flex-shrink-0">
+<span class="material-symbols-outlined text-tertiary" data-icon="military_tech" data-weight="fill" style="font-variation-settings: 'FILL' 1;">military_tech</span>
+</div>
+<div>
+<h4 class="font-bold text-on-surface">Go Premium</h4>
+<p class="text-body-sm text-slate-600 mt-xs">Unlock exclusive mock exams and tutor support.</p>
+<button class="mt-sm text-tertiary font-bold text-body-sm flex items-center gap-1 hover:gap-2 transition-all">
+                                Upgrade Now <span class="material-symbols-outlined text-sm" data-icon="arrow_forward">arrow_forward</span>
+</button>
+</div>
+</div>
+</section>
+</aside>
+</div>
+</main>
+<!-- BottomNavBar -->
+<nav class="md:hidden fixed bottom-0 w-full z-50 rounded-t-2xl bg-white/80 dark:bg-slate-900/80 backdrop-blur-md border-t border-slate-100 dark:border-slate-800 shadow-[0px_-10px_30px_rgba(37,99,235,0.08)]">
+<div class="flex justify-around items-center w-full px-4 py-3 pb-safe">
+<a class="flex flex-col items-center justify-center text-slate-400 dark:text-slate-500 hover:text-blue-500 dark:hover:text-blue-300 active:scale-90 transition-transform" href="#">
+<span class="material-symbols-outlined" data-icon="grid_view">grid_view</span>
+<span class="font-lexend text-[11px] font-medium">Dashboard</span>
+</a>
+<a class="flex flex-col items-center justify-center text-slate-400 dark:text-slate-500 hover:text-blue-500 dark:hover:text-blue-300 active:scale-90 transition-transform" href="#">
+<span class="material-symbols-outlined" data-icon="auto_stories">auto_stories</span>
+<span class="font-lexend text-[11px] font-medium">Courses</span>
+</a>
+<a class="flex flex-col items-center justify-center text-slate-400 dark:text-slate-500 hover:text-blue-500 dark:hover:text-blue-300 active:scale-90 transition-transform" href="#">
+<span class="material-symbols-outlined" data-icon="leaderboard">leaderboard</span>
+<span class="font-lexend text-[11px] font-medium">Ranks</span>
+</a>
+<a class="flex flex-col items-center justify-center text-blue-600 dark:text-blue-400 bg-blue-50 dark:bg-blue-900/30 rounded-xl px-4 py-1 active:scale-90 transition-transform" href="#">
+<span class="material-symbols-outlined" data-icon="person">person</span>
+<span class="font-lexend text-[11px] font-medium">Profile</span>
+</a>
+</div>
+</nav>
+</body></html>

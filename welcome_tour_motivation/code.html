@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@300;400;500;600;700;800&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "surface-dim": "#cbdbf5",
+            "surface-container-low": "#eff4ff",
+            "surface": "#f8f9ff",
+            "primary-container": "#2563eb",
+            "background": "#f8f9ff",
+            "on-primary-fixed-variant": "#003ea8",
+            "secondary": "#006c49",
+            "primary": "#004ac6",
+            "on-background": "#0b1c30",
+            "secondary-fixed-dim": "#4edea3",
+            "on-primary-fixed": "#00174b",
+            "tertiary-fixed": "#ffddb8",
+            "on-primary-container": "#eeefff",
+            "on-error-container": "#93000a",
+            "surface-bright": "#f8f9ff",
+            "on-tertiary-fixed-variant": "#653e00",
+            "primary-fixed-dim": "#b4c5ff",
+            "on-surface-variant": "#434655",
+            "surface-container": "#e5eeff",
+            "tertiary-container": "#996100",
+            "on-secondary-fixed-variant": "#005236",
+            "tertiary-fixed-dim": "#ffb95f",
+            "tertiary": "#784b00",
+            "on-secondary-fixed": "#002113",
+            "outline": "#737686",
+            "on-tertiary": "#ffffff",
+            "error": "#ba1a1a",
+            "on-tertiary-container": "#ffeedd",
+            "error-container": "#ffdad6",
+            "surface-tint": "#0053db",
+            "on-tertiary-fixed": "#2a1700",
+            "surface-container-highest": "#d3e4fe",
+            "on-secondary-container": "#00714d",
+            "secondary-fixed": "#6ffbbe",
+            "on-secondary": "#ffffff",
+            "surface-container-high": "#dce9ff",
+            "surface-variant": "#d3e4fe",
+            "on-primary": "#ffffff",
+            "inverse-primary": "#b4c5ff",
+            "outline-variant": "#c3c6d7",
+            "on-surface": "#0b1c30",
+            "on-error": "#ffffff",
+            "inverse-surface": "#213145",
+            "inverse-on-surface": "#eaf1ff",
+            "secondary-container": "#6cf8bb",
+            "surface-container-lowest": "#ffffff",
+            "primary-fixed": "#dbe1ff"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+          "spacing": {
+            "xl": "80px",
+            "lg": "48px",
+            "xs": "4px",
+            "md": "24px",
+            "container-max": "1280px",
+            "sm": "12px",
+            "gutter": "24px",
+            "base": "8px"
+          },
+          "fontFamily": {
+            "headline-md": ["Lexend"],
+            "label-caps": ["Inter"],
+            "display-lg": ["Lexend"],
+            "body-base": ["Inter"],
+            "title-lg": ["Lexend"],
+            "body-sm": ["Inter"],
+            "lexend": ["Lexend"]
+          },
+          "fontSize": {
+            "headline-md": ["32px", {"lineHeight": "40px", "fontWeight": "600"}],
+            "label-caps": ["12px", {"lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "600"}],
+            "display-lg": ["48px", {"lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+            "body-base": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+            "title-lg": ["20px", {"lineHeight": "28px", "fontWeight": "500"}],
+            "body-sm": ["14px", {"lineHeight": "20px", "fontWeight": "400"}]
+          }
+        }
+      }
+    }
+  </script>
+<style>
+    .material-symbols-outlined {
+      font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+    }
+    .streak-glow {
+      filter: drop-shadow(0 0 12px rgba(255, 185, 95, 0.4));
+    }
+    .glass-card {
+      background: rgba(255, 255, 255, 0.7);
+      backdrop-filter: blur(10px);
+      border: 1px solid rgba(255, 255, 255, 0.3);
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-background min-h-screen flex flex-col font-body-base antialiased overflow-x-hidden">
+<!-- TopAppBar Component (Transactional/Onboarding Mode) -->
+<header class="fixed top-0 left-0 w-full z-50 flex justify-between items-center px-6 h-16 bg-[#FAFAFB] border-b border-gray-100 shadow-[0px_10px_30px_rgba(37,99,235,0.08)]">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-blue-600" data-icon="school">school</span>
+<span class="font-lexend text-xl font-extrabold tracking-tight text-blue-600">Ethiopian Scholar</span>
+</div>
+<button class="font-lexend text-gray-500 hover:bg-blue-50 transition-colors px-4 py-1.5 rounded-lg active:scale-95 duration-200">
+      Skip
+    </button>
+</header>
+<!-- Main Content Area -->
+<main class="flex-grow flex flex-col items-center justify-center px-6 pt-24 pb-32 max-w-container-max mx-auto w-full">
+<!-- Hero Visualization: Streak Counter & Badges (Asymmetric Layout) -->
+<div class="relative w-full max-w-4xl grid grid-cols-1 md:grid-cols-12 gap-8 items-center">
+<!-- Left side: Streak Counter (Bento Grid Style) -->
+<div class="md:col-span-7 flex flex-col gap-6">
+<div class="bg-surface-container-lowest rounded-[2rem] p-8 shadow-[0px_20px_40px_rgba(37,99,235,0.1)] border border-blue-50 relative overflow-hidden group transition-transform hover:-translate-y-1">
+<div class="absolute -top-12 -right-12 w-48 h-48 bg-tertiary-fixed-dim/20 rounded-full blur-3xl"></div>
+<div class="relative z-10 flex flex-col items-center">
+<div class="flex items-center justify-center w-24 h-24 rounded-3xl bg-tertiary-container shadow-lg mb-4 streak-glow">
+<span class="material-symbols-outlined text-white text-5xl" data-icon="local_fire_department" style="font-variation-settings: 'FILL' 1;">local_fire_department</span>
+</div>
+<div class="text-center">
+<span class="font-lexend text-6xl font-black text-on-background tracking-tighter">12</span>
+<p class="font-lexend text-on-surface-variant font-semibold tracking-widest uppercase text-xs mt-1">Day Streak</p>
+</div>
+</div>
+<!-- Weekly Calendar Visual -->
+<div class="mt-8 grid grid-cols-7 gap-2">
+<div class="flex flex-col items-center gap-1">
+<span class="text-[10px] font-bold text-outline uppercase">M</span>
+<div class="w-8 h-8 rounded-full bg-secondary-container flex items-center justify-center">
+<span class="material-symbols-outlined text-on-secondary-container text-sm" data-icon="check">check</span>
+</div>
+</div>
+<div class="flex flex-col items-center gap-1">
+<span class="text-[10px] font-bold text-outline uppercase">T</span>
+<div class="w-8 h-8 rounded-full bg-secondary-container flex items-center justify-center">
+<span class="material-symbols-outlined text-on-secondary-container text-sm" data-icon="check">check</span>
+</div>
+</div>
+<div class="flex flex-col items-center gap-1">
+<span class="text-[10px] font-bold text-outline uppercase">W</span>
+<div class="w-8 h-8 rounded-full bg-secondary-container flex items-center justify-center">
+<span class="material-symbols-outlined text-on-secondary-container text-sm" data-icon="check">check</span>
+</div>
+</div>
+<div class="flex flex-col items-center gap-1">
+<span class="text-[10px] font-bold text-outline uppercase">T</span>
+<div class="w-8 h-8 rounded-full bg-secondary-container flex items-center justify-center">
+<span class="material-symbols-outlined text-on-secondary-container text-sm" data-icon="check">check</span>
+</div>
+</div>
+<div class="flex flex-col items-center gap-1">
+<span class="text-[10px] font-bold text-primary uppercase">F</span>
+<div class="w-8 h-8 rounded-full bg-primary-container flex items-center justify-center ring-4 ring-blue-100">
+<span class="material-symbols-outlined text-white text-sm" data-icon="bolt" style="font-variation-settings: 'FILL' 1;">bolt</span>
+</div>
+</div>
+<div class="flex flex-col items-center gap-1 opacity-40">
+<span class="text-[10px] font-bold text-outline uppercase">S</span>
+<div class="w-8 h-8 rounded-full border-2 border-outline-variant"></div>
+</div>
+<div class="flex flex-col items-center gap-1 opacity-40">
+<span class="text-[10px] font-bold text-outline uppercase">S</span>
+<div class="w-8 h-8 rounded-full border-2 border-outline-variant"></div>
+</div>
+</div>
+</div>
+</div>
+<!-- Right side: Achievement Badges (Floating Layout) -->
+<div class="md:col-span-5 flex flex-col gap-4 relative h-full">
+<!-- Badge 1 -->
+<div class="glass-card p-4 rounded-2xl flex items-center gap-4 shadow-sm self-end w-full max-w-[280px] hover:scale-105 transition-transform duration-300">
+<div class="w-12 h-12 rounded-full bg-gradient-to-br from-yellow-400 to-orange-500 p-0.5">
+<div class="w-full h-full rounded-full bg-white flex items-center justify-center">
+<span class="material-symbols-outlined text-orange-500" data-icon="workspace_premium" style="font-variation-settings: 'FILL' 1;">workspace_premium</span>
+</div>
+</div>
+<div>
+<h4 class="font-lexend text-sm font-bold text-on-background">Early Riser</h4>
+<p class="text-[10px] text-outline">Complete 3 lessons before 8 AM</p>
+</div>
+</div>
+<!-- Badge 2 -->
+<div class="glass-card p-4 rounded-2xl flex items-center gap-4 shadow-md self-start w-full max-w-[280px] translate-x-4 hover:scale-105 transition-transform duration-300">
+<div class="w-12 h-12 rounded-full bg-gradient-to-br from-blue-400 to-indigo-600 p-0.5">
+<div class="w-full h-full rounded-full bg-white flex items-center justify-center">
+<span class="material-symbols-outlined text-blue-600" data-icon="military_tech" style="font-variation-settings: 'FILL' 1;">military_tech</span>
+</div>
+</div>
+<div>
+<h4 class="font-lexend text-sm font-bold text-on-background">Quiz Master</h4>
+<p class="text-[10px] text-outline">Get 100% on 5 consecutive quizzes</p>
+</div>
+</div>
+<!-- Badge 3 -->
+<div class="glass-card p-4 rounded-2xl flex items-center gap-4 shadow-sm self-center w-full max-w-[280px] -translate-x-4 hover:scale-105 transition-transform duration-300">
+<div class="w-12 h-12 rounded-full bg-gradient-to-br from-emerald-400 to-green-600 p-0.5">
+<div class="w-full h-full rounded-full bg-white flex items-center justify-center">
+<span class="material-symbols-outlined text-emerald-600" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+</div>
+<div>
+<h4 class="font-lexend text-sm font-bold text-on-background">habit Builder</h4>
+<p class="text-[10px] text-outline">Maintain a 7-day streak</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Text Content -->
+<div class="mt-16 text-center max-w-2xl">
+<h1 class="font-headline-md text-headline-md text-on-background mb-4">Learn Daily, Earn Rewards</h1>
+<p class="font-body-base text-body-base text-on-surface-variant px-4">
+        Build a learning habit with our daily streak system. Earn exclusive badges as you complete lessons and ace your quizzes.
+      </p>
+</div>
+<!-- Pagination Dots -->
+<div class="mt-8 flex gap-2">
+<div class="w-2 h-2 rounded-full bg-blue-200"></div>
+<div class="w-6 h-2 rounded-full bg-primary-container"></div>
+<div class="w-2 h-2 rounded-full bg-blue-200"></div>
+<div class="w-2 h-2 rounded-full bg-blue-200"></div>
+</div>
+</main>
+<!-- Bottom Action Bar (Manual Navigation for Transactional Screen) -->
+<footer class="fixed bottom-0 left-0 w-full px-6 py-8 flex justify-between items-center max-w-container-max mx-auto bg-transparent pointer-events-none">
+<button class="pointer-events-auto flex items-center gap-2 px-6 py-3 rounded-xl font-lexend font-semibold text-primary hover:bg-blue-50 transition-all active:scale-95">
+<span class="material-symbols-outlined" data-icon="arrow_back">arrow_back</span>
+      Back
+    </button>
+<button class="pointer-events-auto flex items-center gap-2 bg-primary-container text-white px-10 py-4 rounded-xl font-lexend font-bold shadow-[0px_10px_20px_rgba(37,99,235,0.25)] hover:shadow-[0px_15px_30px_rgba(37,99,235,0.3)] transition-all active:scale-95 group">
+      Next
+      <span class="material-symbols-outlined group-hover:translate-x-1 transition-transform" data-icon="arrow_forward">arrow_forward</span>
+</button>
+</footer>
+<!-- Abstract Background Elements -->
+<div class="fixed top-1/2 left-0 -translate-x-1/2 -translate-y-1/2 w-[500px] h-[500px] bg-blue-100 rounded-full blur-[120px] -z-10 opacity-30"></div>
+<div class="fixed bottom-0 right-0 translate-x-1/4 translate-y-1/4 w-[400px] h-[400px] bg-tertiary-fixed-dim rounded-full blur-[100px] -z-10 opacity-20"></div>
+</body></html>

@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@300;400;500;600;700;800&amp;family=Inter:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-background": "#0b1c30",
+                    "error": "#ba1a1a",
+                    "error-container": "#ffdad6",
+                    "primary-fixed": "#dbe1ff",
+                    "inverse-primary": "#b4c5ff",
+                    "primary-container": "#2563eb",
+                    "on-secondary-fixed": "#002113",
+                    "inverse-surface": "#213145",
+                    "surface": "#f8f9ff",
+                    "on-error-container": "#93000a",
+                    "secondary-fixed": "#6ffbbe",
+                    "surface-container-high": "#dce9ff",
+                    "on-tertiary": "#ffffff",
+                    "on-primary": "#ffffff",
+                    "background": "#f8f9ff",
+                    "surface-container-lowest": "#ffffff",
+                    "tertiary-fixed-dim": "#ffb95f",
+                    "on-secondary-container": "#00714d",
+                    "surface-dim": "#cbdbf5",
+                    "surface-bright": "#f8f9ff",
+                    "surface-container-low": "#eff4ff",
+                    "outline": "#737686",
+                    "on-tertiary-fixed": "#2a1700",
+                    "on-surface": "#0b1c30",
+                    "on-primary-fixed-variant": "#003ea8",
+                    "on-primary-fixed": "#00174b",
+                    "primary-fixed-dim": "#b4c5ff",
+                    "on-primary-container": "#eeefff",
+                    "tertiary-fixed": "#ffddb8",
+                    "on-error": "#ffffff",
+                    "tertiary": "#784b00",
+                    "tertiary-container": "#996100",
+                    "surface-tint": "#0053db",
+                    "on-surface-variant": "#434655",
+                    "surface-container": "#e5eeff",
+                    "secondary-fixed-dim": "#4edea3",
+                    "secondary-container": "#6cf8bb",
+                    "outline-variant": "#c3c6d7",
+                    "on-secondary-fixed-variant": "#005236",
+                    "secondary": "#006c49",
+                    "on-secondary": "#ffffff",
+                    "primary": "#004ac6",
+                    "surface-variant": "#d3e4fe",
+                    "on-tertiary-container": "#ffeedd",
+                    "on-tertiary-fixed-variant": "#653e00",
+                    "surface-container-highest": "#d3e4fe",
+                    "inverse-on-surface": "#eaf1ff"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "xs": "4px",
+                    "xl": "80px",
+                    "sm": "12px",
+                    "lg": "48px",
+                    "base": "8px",
+                    "gutter": "24px",
+                    "container-max": "1280px",
+                    "md": "24px"
+            },
+            "fontFamily": {
+                    "headline-md": ["Lexend"],
+                    "title-lg": ["Lexend"],
+                    "body-sm": ["Inter"],
+                    "body-base": ["Inter"],
+                    "label-caps": ["Inter"],
+                    "display-lg": ["Lexend"]
+            },
+            "fontSize": {
+                    "headline-md": ["32px", {"lineHeight": "40px", "fontWeight": "600"}],
+                    "title-lg": ["20px", {"lineHeight": "28px", "fontWeight": "500"}],
+                    "body-sm": ["14px", {"lineHeight": "20px", "fontWeight": "400"}],
+                    "body-base": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                    "label-caps": ["12px", {"lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                    "display-lg": ["48px", {"lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "700"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .bento-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 1.5rem;
+        }
+        .glass-card {
+            background: rgba(255, 255, 255, 0.8);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.3);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface font-body-base text-on-surface antialiased min-h-screen">
+<!-- TopAppBar -->
+<header class="bg-white dark:bg-slate-900 border-b border-slate-200 dark:border-slate-800 shadow-sm docked full-width top-0 font-lexend antialiased flex items-center justify-between px-6 h-16 w-full z-40 sticky">
+<div class="flex items-center gap-4">
+<button class="text-blue-600 dark:text-blue-400 hover:bg-slate-50 dark:hover:bg-slate-800 transition-colors p-2 rounded-lg active:scale-95 duration-150">
+<span class="material-symbols-outlined" data-icon="menu">menu</span>
+</button>
+<h1 class="text-xl font-extrabold tracking-tight text-blue-600 dark:text-blue-400">Curriculum Manager</h1>
+</div>
+<div class="flex items-center gap-3">
+<span class="hidden md:block text-slate-500 font-medium text-sm">Admin User</span>
+<div class="w-10 h-10 rounded-full bg-primary-container flex items-center justify-center text-white font-bold overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="professional portrait of a male administrator in a light blue shirt with a focused and friendly expression" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBGZrcpg4dT6dzOwSRoXEoOxyaUZzIRHMM52uztzR6cv-SIDvs39g2GtqgYMuu-LI3bfztoUuI22CZ6c67acGMU5frOvsWTV32fIUvl9M2bRuN7z6MWnrO98ak1saGQHK9uK8qiaiWi2oxPvSYTx8r5lwsUs-92zwaYwLTGW2DQeuQFWg2itePF6bh5gdh67Y1olaPGkZYCiTg86vWeX9OeivVMWjMERckaQs5600NIp0BDP3in8MCIHmWePNL3kvgwpit3_15aj-g-"/>
+</div>
+</div>
+</header>
+<main class="max-w-container-max mx-auto px-6 py-8 pb-32">
+<!-- Dashboard Header -->
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-8">
+<div>
+<nav class="flex items-center gap-2 text-slate-500 text-sm mb-2">
+<span>Grades</span>
+<span class="material-symbols-outlined text-xs">chevron_right</span>
+<span class="text-blue-600 font-semibold">Grade 12</span>
+</nav>
+<h2 class="font-headline-md text-headline-md text-on-background">Grade 12: Natural Science</h2>
+</div>
+<button class="bg-primary-container text-white px-6 py-3 rounded-xl font-lexend font-semibold flex items-center gap-2 shadow-lg shadow-blue-500/20 hover:translate-y-[-2px] transition-all active:scale-95">
+<span class="material-symbols-outlined">add</span>
+                Add Subject
+            </button>
+</div>
+<!-- Curriculum Health Bento Grid Section -->
+<div class="grid grid-cols-1 lg:grid-cols-3 gap-6 mb-10">
+<!-- Health Status Card -->
+<div class="lg:col-span-2 bg-white rounded-2xl p-6 shadow-[0px_10px_30px_rgba(37,99,235,0.08)] border border-slate-100 flex flex-col md:flex-row gap-8 items-center">
+<div class="relative w-40 h-40 flex items-center justify-center">
+<svg class="w-full h-full transform -rotate-90">
+<circle class="text-slate-100" cx="80" cy="80" fill="transparent" r="70" stroke="currentColor" stroke-width="12"></circle>
+<circle class="text-secondary transition-all duration-1000" cx="80" cy="80" fill="transparent" r="70" stroke="currentColor" stroke-dasharray="440" stroke-dashoffset="66" stroke-width="12"></circle>
+</svg>
+<div class="absolute inset-0 flex flex-col items-center justify-center">
+<span class="font-headline-md text-headline-md text-secondary">85%</span>
+<span class="text-xs font-bold text-slate-400 tracking-widest uppercase">Health</span>
+</div>
+</div>
+<div class="flex-1 space-y-4">
+<h3 class="font-title-lg text-title-lg text-on-background">Curriculum Health</h3>
+<p class="text-body-sm text-slate-500">Most subjects are updated. Content gaps identified in Advanced Mathematics Unit 4 and Biology Lab Simulations.</p>
+<div class="grid grid-cols-2 gap-4 pt-2">
+<div class="bg-blue-50 p-3 rounded-lg border border-blue-100">
+<span class="block text-xs font-bold text-blue-400 uppercase tracking-wider">Missing Docs</span>
+<span class="text-lg font-bold text-blue-700">12 Files</span>
+</div>
+<div class="bg-error-container p-3 rounded-lg border border-error/10">
+<span class="block text-xs font-bold text-on-error-container uppercase tracking-wider">Late Reviews</span>
+<span class="text-lg font-bold text-error">3 Units</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Quick Stats Card -->
+<div class="bg-primary-container rounded-2xl p-6 text-white shadow-xl flex flex-col justify-between relative overflow-hidden">
+<div class="relative z-10">
+<span class="material-symbols-outlined text-4xl opacity-50 mb-4">analytics</span>
+<h3 class="font-title-lg text-title-lg">Stream Summary</h3>
+<div class="mt-4 space-y-3">
+<div class="flex justify-between items-center text-sm border-b border-white/20 pb-2">
+<span class="opacity-80">Total Subjects</span>
+<span class="font-bold">6</span>
+</div>
+<div class="flex justify-between items-center text-sm border-b border-white/20 pb-2">
+<span class="opacity-80">Total Units</span>
+<span class="font-bold">42</span>
+</div>
+<div class="flex justify-between items-center text-sm">
+<span class="opacity-80">Video Assets</span>
+<span class="font-bold">156</span>
+</div>
+</div>
+</div>
+<div class="absolute -bottom-8 -right-8 w-32 h-32 bg-white/10 rounded-full blur-2xl"></div>
+</div>
+</div>
+<!-- Subjects List -->
+<h3 class="font-title-lg text-title-lg text-on-background mb-6 px-2">Core Subjects</h3>
+<div class="space-y-4">
+<!-- Subject: Physics -->
+<div class="group bg-white rounded-2xl border border-slate-100 shadow-[0px_4px_20px_rgba(37,99,235,0.04)] overflow-hidden transition-all hover:shadow-[0px_10px_30px_rgba(37,99,235,0.08)] hover:-translate-y-1">
+<div class="p-5 flex flex-col md:flex-row md:items-center justify-between gap-4">
+<div class="flex items-center gap-5">
+<div class="w-14 h-14 bg-blue-50 rounded-xl flex items-center justify-center text-blue-600">
+<span class="material-symbols-outlined text-3xl" style="font-variation-settings: 'FILL' 1;">electric_bolt</span>
+</div>
+<div>
+<h4 class="font-lexend font-bold text-lg text-slate-800">Physics</h4>
+<div class="flex items-center gap-3 mt-1">
+<span class="bg-blue-100 text-blue-700 text-[10px] px-2 py-0.5 rounded-full font-bold uppercase tracking-wider">8 Units</span>
+<span class="text-slate-400 text-xs flex items-center gap-1">
+<span class="material-symbols-outlined text-sm">description</span> 32 Lessons
+                                </span>
+</div>
+</div>
+</div>
+<div class="flex items-center gap-3">
+<div class="hidden sm:block text-right mr-4">
+<span class="block text-xs font-bold text-slate-400 uppercase tracking-widest">Last Update</span>
+<span class="text-sm text-slate-600">2 days ago</span>
+</div>
+<button class="bg-slate-50 text-slate-600 px-4 py-2.5 rounded-xl text-sm font-semibold border border-slate-100 hover:bg-slate-100 transition-colors flex items-center gap-2">
+                            Manage Units
+                            <span class="material-symbols-outlined text-sm">keyboard_arrow_down</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Subject: Chemistry -->
+<div class="group bg-white rounded-2xl border border-slate-100 shadow-[0px_4px_20px_rgba(37,99,235,0.04)] overflow-hidden transition-all hover:shadow-[0px_10px_30px_rgba(37,99,235,0.08)] hover:-translate-y-1">
+<div class="p-5 flex flex-col md:flex-row md:items-center justify-between gap-4">
+<div class="flex items-center gap-5">
+<div class="w-14 h-14 bg-secondary-container/20 rounded-xl flex items-center justify-center text-secondary">
+<span class="material-symbols-outlined text-3xl" style="font-variation-settings: 'FILL' 1;">science</span>
+</div>
+<div>
+<h4 class="font-lexend font-bold text-lg text-slate-800">Chemistry</h4>
+<div class="flex items-center gap-3 mt-1">
+<span class="bg-secondary-container/30 text-secondary-container text-[10px] px-2 py-0.5 rounded-full font-bold uppercase tracking-wider">7 Units</span>
+<span class="text-slate-400 text-xs flex items-center gap-1">
+<span class="material-symbols-outlined text-sm">description</span> 28 Lessons
+                                </span>
+</div>
+</div>
+</div>
+<div class="flex items-center gap-3">
+<div class="hidden sm:block text-right mr-4">
+<span class="block text-xs font-bold text-slate-400 uppercase tracking-widest">Last Update</span>
+<span class="text-sm text-slate-600">Oct 12, 2023</span>
+</div>
+<button class="bg-slate-50 text-slate-600 px-4 py-2.5 rounded-xl text-sm font-semibold border border-slate-100 hover:bg-slate-100 transition-colors flex items-center gap-2">
+                            Manage Units
+                            <span class="material-symbols-outlined text-sm">keyboard_arrow_down</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Subject: Biology -->
+<div class="group bg-white rounded-2xl border border-slate-100 shadow-[0px_4px_20px_rgba(37,99,235,0.04)] overflow-hidden transition-all hover:shadow-[0px_10px_30px_rgba(37,99,235,0.08)] hover:-translate-y-1">
+<div class="p-5 flex flex-col md:flex-row md:items-center justify-between gap-4">
+<div class="flex items-center gap-5">
+<div class="w-14 h-14 bg-tertiary-container/10 rounded-xl flex items-center justify-center text-tertiary">
+<span class="material-symbols-outlined text-3xl" style="font-variation-settings: 'FILL' 1;">biotech</span>
+</div>
+<div>
+<h4 class="font-lexend font-bold text-lg text-slate-800">Biology</h4>
+<div class="flex items-center gap-3 mt-1">
+<span class="bg-tertiary-container/20 text-tertiary text-[10px] px-2 py-0.5 rounded-full font-bold uppercase tracking-wider">9 Units</span>
+<span class="text-slate-400 text-xs flex items-center gap-1">
+<span class="material-symbols-outlined text-sm">description</span> 40 Lessons
+                                </span>
+</div>
+</div>
+</div>
+<div class="flex items-center gap-3">
+<div class="hidden sm:block text-right mr-4">
+<span class="block text-xs font-bold text-error uppercase tracking-widest">Critical Alert</span>
+<span class="text-sm text-error font-medium">Content Missing</span>
+</div>
+<button class="bg-slate-50 text-slate-600 px-4 py-2.5 rounded-xl text-sm font-semibold border border-slate-100 hover:bg-slate-100 transition-colors flex items-center gap-2">
+                            Manage Units
+                            <span class="material-symbols-outlined text-sm">keyboard_arrow_down</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Subject: Mathematics -->
+<div class="group bg-white rounded-2xl border border-slate-100 shadow-[0px_4px_20px_rgba(37,99,235,0.04)] overflow-hidden transition-all hover:shadow-[0px_10px_30px_rgba(37,99,235,0.08)] hover:-translate-y-1">
+<div class="p-5 flex flex-col md:flex-row md:items-center justify-between gap-4">
+<div class="flex items-center gap-5">
+<div class="w-14 h-14 bg-primary-fixed rounded-xl flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-3xl" style="font-variation-settings: 'FILL' 1;">calculate</span>
+</div>
+<div>
+<h4 class="font-lexend font-bold text-lg text-slate-800">Mathematics</h4>
+<div class="flex items-center gap-3 mt-1">
+<span class="bg-primary-fixed/50 text-primary text-[10px] px-2 py-0.5 rounded-full font-bold uppercase tracking-wider">10 Units</span>
+<span class="text-slate-400 text-xs flex items-center gap-1">
+<span class="material-symbols-outlined text-sm">description</span> 45 Lessons
+                                </span>
+</div>
+</div>
+</div>
+<div class="flex items-center gap-3">
+<div class="hidden sm:block text-right mr-4">
+<span class="block text-xs font-bold text-slate-400 uppercase tracking-widest">Last Update</span>
+<span class="text-sm text-slate-600">Today</span>
+</div>
+<button class="bg-slate-50 text-slate-600 px-4 py-2.5 rounded-xl text-sm font-semibold border border-slate-100 hover:bg-slate-100 transition-colors flex items-center gap-2">
+                            Manage Units
+                            <span class="material-symbols-outlined text-sm">keyboard_arrow_down</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+</main>
+<!-- BottomNavBar (Mobile Only) -->
+<nav class="fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-4 py-3 md:hidden bg-white/80 dark:bg-slate-900/80 backdrop-blur-md border-t border-slate-200 dark:border-slate-800 shadow-[0_-10px_30px_rgba(37,99,235,0.08)] rounded-t-2xl">
+<div class="flex flex-col items-center justify-center text-slate-400 dark:text-slate-500 hover:text-blue-500 active:scale-90 transition-all cursor-pointer">
+<span class="material-symbols-outlined">grid_view</span>
+<span class="font-lexend text-[10px] font-semibold tracking-wide uppercase mt-1">Overview</span>
+</div>
+<div class="flex flex-col items-center justify-center text-blue-600 dark:text-blue-400 bg-blue-50 dark:bg-blue-900/30 rounded-xl px-4 py-1 active:scale-90 transition-all cursor-pointer">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">account_tree</span>
+<span class="font-lexend text-[10px] font-semibold tracking-wide uppercase mt-1">Structure</span>
+</div>
+<div class="flex flex-col items-center justify-center text-slate-400 dark:text-slate-500 hover:text-blue-500 active:scale-90 transition-all cursor-pointer">
+<span class="material-symbols-outlined">school</span>
+<span class="font-lexend text-[10px] font-semibold tracking-wide uppercase mt-1">Grades</span>
+</div>
+<div class="flex flex-col items-center justify-center text-slate-400 dark:text-slate-500 hover:text-blue-500 active:scale-90 transition-all cursor-pointer">
+<span class="material-symbols-outlined">trending_up</span>
+<span class="font-lexend text-[10px] font-semibold tracking-wide uppercase mt-1">Insights</span>
+</div>
+</nav>
+<!-- Floating Action Button (FAB) - Contextual for mobile subject addition -->
+<div class="fixed bottom-24 right-6 md:hidden z-50">
+<button class="bg-primary-container text-white w-14 h-14 rounded-full flex items-center justify-center shadow-2xl active:scale-95 transition-all">
+<span class="material-symbols-outlined text-3xl">add</span>
+</button>
+</div>
+</body></html>

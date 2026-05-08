@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Exam Results - Ethiopian Scholar Tech</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@300;400;500;600;700;800;900&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "surface-container-low": "#eff4ff",
+                    "inverse-primary": "#b4c5ff",
+                    "surface-container": "#e5eeff",
+                    "on-primary": "#ffffff",
+                    "error-container": "#ffdad6",
+                    "surface-container-lowest": "#ffffff",
+                    "on-secondary-fixed": "#002113",
+                    "background": "#f8f9ff",
+                    "on-primary-fixed": "#00174b",
+                    "secondary": "#006c49",
+                    "primary-container": "#2563eb",
+                    "tertiary-fixed": "#ffddb8",
+                    "outline": "#737686",
+                    "error": "#ba1a1a",
+                    "surface-dim": "#cbdbf5",
+                    "tertiary": "#784b00",
+                    "inverse-on-surface": "#eaf1ff",
+                    "on-tertiary-fixed-variant": "#653e00",
+                    "surface-container-highest": "#d3e4fe",
+                    "on-tertiary": "#ffffff",
+                    "primary": "#004ac6",
+                    "on-secondary-fixed-variant": "#005236",
+                    "on-error": "#ffffff",
+                    "on-background": "#0b1c30",
+                    "inverse-surface": "#213145",
+                    "on-tertiary-container": "#ffeedd",
+                    "on-primary-fixed-variant": "#003ea8",
+                    "surface-variant": "#d3e4fe",
+                    "surface-container-high": "#dce9ff",
+                    "primary-fixed-dim": "#b4c5ff",
+                    "secondary-fixed-dim": "#4edea3",
+                    "secondary-fixed": "#6ffbbe",
+                    "on-secondary-container": "#00714d",
+                    "surface-bright": "#f8f9ff",
+                    "on-primary-container": "#eeefff",
+                    "surface": "#f8f9ff",
+                    "secondary-container": "#6cf8bb",
+                    "on-error-container": "#93000a",
+                    "tertiary-fixed-dim": "#ffb95f",
+                    "on-tertiary-fixed": "#2a1700",
+                    "on-surface-variant": "#434655",
+                    "on-surface": "#0b1c30",
+                    "tertiary-container": "#996100",
+                    "primary-fixed": "#dbe1ff",
+                    "surface-tint": "#0053db",
+                    "outline-variant": "#c3c6d7",
+                    "on-secondary": "#ffffff"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "xl": "80px",
+                    "lg": "48px",
+                    "gutter": "24px",
+                    "container-max": "1280px",
+                    "base": "8px",
+                    "xs": "4px",
+                    "md": "24px",
+                    "sm": "12px"
+            },
+            "fontFamily": {
+                    "headline-md": ["Lexend"],
+                    "label-caps": ["Inter"],
+                    "display-lg": ["Lexend"],
+                    "body-sm": ["Inter"],
+                    "title-lg": ["Lexend"],
+                    "body-base": ["Inter"]
+            },
+            "fontSize": {
+                    "headline-md": ["32px", {"lineHeight": "40px", "fontWeight": "600"}],
+                    "label-caps": ["12px", {"lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                    "display-lg": ["48px", {"lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "body-sm": ["14px", {"lineHeight": "20px", "fontWeight": "400"}],
+                    "title-lg": ["20px", {"lineHeight": "28px", "fontWeight": "500"}],
+                    "body-base": ["16px", {"lineHeight": "24px", "fontWeight": "400"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .circular-progress {
+            background: radial-gradient(closest-side, white 79%, transparent 80% 100%),
+                        conic-gradient(#2563eb 85%, #e5eeff 0);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-background font-body-base">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-50 flex justify-between items-center px-4 h-16 bg-white dark:bg-gray-900 border-b border-gray-100 dark:border-gray-800 shadow-[0px_10px_30px_rgba(37,99,235,0.08)]">
+<div class="flex items-center gap-4">
+<button class="text-blue-600 dark:text-blue-400 active:scale-95 transition-transform duration-200">
+<span class="material-symbols-outlined" data-icon="arrow_back">arrow_back</span>
+</button>
+<h1 class="font-['Lexend'] font-semibold text-lg text-blue-600 dark:text-blue-400">Exam Results</h1>
+</div>
+<button class="text-blue-600 dark:text-blue-400 active:scale-95 transition-transform duration-200">
+<span class="material-symbols-outlined" data-icon="more_vert">more_vert</span>
+</button>
+</header>
+<main class="pt-24 pb-32 px-gutter max-w-container-max mx-auto">
+<!-- Hero Celebratory Section -->
+<section class="text-center mb-lg">
+<div class="relative inline-block mb-md">
+<div class="absolute -inset-4 bg-primary-container/10 rounded-full blur-2xl"></div>
+<img alt="Trophy" class="w-32 h-32 relative z-10" data-alt="3D stylized golden trophy with sparkling confetti around it on a clean white background, vibrant and celebratory" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBMLsdvPSTeQ4jZmnrd1OCL2puU4nFRoBahR0P4FuZbbzB7uzze98uWSwUzGoW3YfeR1TJWINem6b1h8v4zjiv75Dqb5oXiYZRt16_HXOqNn1mScuNDQsggzEXy6bHJjRkg7pjd8AiLdpr2-AKODeAvboJbMv5eoqeJggTYIhipIzD5UoJdHyQ9Eb8R86pKvNj5-Qmet4o2gTuU4FEXtGLDvhgN8L7ZeFOjtz2vZVu0rEfxhwd4nYfYKMJYqMFhsfTxirUVH5CDoA6u"/>
+</div>
+<h2 class="font-headline-md text-headline-md text-on-background mb-xs">Exam Completed!</h2>
+<p class="font-body-base text-on-surface-variant max-w-md mx-auto">You've successfully finished the Physics Unit 4 Assessment. Here is your performance overview.</p>
+</section>
+<!-- Main Content Bento Grid -->
+<div class="grid grid-cols-1 md:grid-cols-12 gap-gutter">
+<!-- Score Card (Progress Bar) -->
+<div class="md:col-span-5 lg:col-span-4 bg-surface-container-lowest rounded-xl p-md border border-outline-variant shadow-[0px_10px_30px_rgba(37,99,235,0.08)] flex flex-col items-center justify-center">
+<div class="relative w-48 h-48 flex items-center justify-center">
+<div class="circular-progress w-full h-full rounded-full flex items-center justify-center">
+<div class="flex flex-col items-center">
+<span class="font-display-lg text-display-lg text-primary">85%</span>
+<span class="font-label-caps text-label-caps text-outline uppercase tracking-widest">Final Score</span>
+</div>
+</div>
+</div>
+<div class="mt-md text-center">
+<div class="inline-flex items-center gap-2 px-4 py-1 bg-secondary-container text-on-secondary-container rounded-full font-label-caps text-label-caps">
+<span class="material-symbols-outlined text-sm" data-icon="auto_awesome" style="font-variation-settings: 'FILL' 1;">auto_awesome</span>
+                        Grade: Excellent
+                    </div>
+</div>
+</div>
+<!-- Summary & Stats Section -->
+<div class="md:col-span-7 lg:col-span-8 grid grid-cols-1 sm:grid-cols-2 gap-sm">
+<!-- Stats Row 1 -->
+<div class="bg-surface-container-lowest rounded-xl p-md border border-outline-variant flex items-center gap-4 hover:bg-surface-container-low transition-colors group">
+<div class="w-12 h-12 rounded-lg bg-primary-container/10 flex items-center justify-center text-primary group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined" data-icon="check_circle" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+</div>
+<div>
+<p class="font-label-caps text-label-caps text-outline">Correct Answers</p>
+<p class="font-title-lg text-title-lg">17 / 20</p>
+</div>
+</div>
+<div class="bg-surface-container-lowest rounded-xl p-md border border-outline-variant flex items-center gap-4 hover:bg-surface-container-low transition-colors group">
+<div class="w-12 h-12 rounded-lg bg-tertiary-container/10 flex items-center justify-center text-tertiary group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined" data-icon="timer">timer</span>
+</div>
+<div>
+<p class="font-label-caps text-label-caps text-outline">Time Taken</p>
+<p class="font-title-lg text-title-lg">28m 15s</p>
+</div>
+</div>
+<!-- Performance Insights Card -->
+<div class="sm:col-span-2 bg-gradient-to-br from-primary-container to-primary text-on-primary-container rounded-xl p-md border border-primary/20 shadow-lg relative overflow-hidden">
+<div class="relative z-10 flex flex-col md:flex-row items-center gap-md">
+<div class="flex-shrink-0">
+<span class="material-symbols-outlined text-[48px] opacity-80" data-icon="lightbulb">lightbulb</span>
+</div>
+<div>
+<h3 class="font-title-lg text-title-lg mb-1">Performance Insights</h3>
+<p class="font-body-base text-on-primary/90">Great job on <span class="font-bold">Thermodynamics</span>! Focus on your <span class="font-bold">circular motion</span> calculations for the next unit to boost your overall accuracy.</p>
+</div>
+</div>
+<!-- Decorative element -->
+<div class="absolute -bottom-8 -right-8 w-32 h-32 bg-white/10 rounded-full blur-2xl"></div>
+</div>
+</div>
+<!-- Achievements & Badges -->
+<div class="md:col-span-12 bg-surface-container-lowest rounded-xl p-md border border-outline-variant">
+<div class="flex items-center justify-between mb-md">
+<h3 class="font-title-lg text-title-lg flex items-center gap-2">
+<span class="material-symbols-outlined text-tertiary" data-icon="military_tech">military_tech</span>
+                        Achievements
+                    </h3>
+</div>
+<div class="flex flex-wrap gap-md justify-center md:justify-start">
+<div class="flex flex-col items-center gap-2 p-4 rounded-xl border-2 border-tertiary-fixed bg-tertiary-fixed/5 group">
+<div class="relative">
+<div class="absolute inset-0 bg-tertiary-fixed/40 rounded-full blur-md group-hover:blur-lg transition-all"></div>
+<img alt="Mechanics Master Badge" class="w-20 h-20 relative z-10" data-alt="Digital achievement badge with metallic gold border and a lightning bolt icon in the center, glow effect, professional educational style" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCidgvJPdwoGp9qY4IJhJkkNdkEHyuLVrNW-2zh4q6th0x1LJWwR3UGHki_0GLYUjJu5DVnykmQMEPytLsUEnfMXUgu3iOOJ2aEew-38TIcYf-w9ewMeMfXKst0K8Qxx5b8zBnFxFpirO0sCyiFWUJPR88WZbdHxGCwzlrr4FiJcsjtn-Z1-_a7-SuXr6gUWHBi5-wfC5UkrP17_g4OAmKpgbYP-JH7SkiDneYVpxgJ3EECZQJdaKb9j7kaR8btgIULtWK7gdJdeu4C"/>
+</div>
+<p class="font-body-base font-bold text-on-background">Mechanics Master</p>
+<p class="font-body-sm text-outline text-center">90% accuracy in Mechanics</p>
+</div>
+<div class="flex flex-col items-center gap-2 p-4 rounded-xl border-2 border-outline-variant/30 bg-surface-container-low opacity-60">
+<div class="relative grayscale">
+<img alt="Speed Demon Badge" class="w-20 h-20" data-alt="Digital achievement badge with silver border and a rocket icon, locked state style" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBvnGOQoh29vi0k5zTF-z8wxR1LTnnHttsTyFfYgrzJ4yOSg7U6QTpuKBN0_wojzE7xkvh1JNux8LHpuS19YjDsxeBT6qAm5lxjJTSXb3qBbrOslSWKH6X-cQUJPGl7zOoVGa-PtJseET_RgNVngknJotnVsBJxr8wdoQ9IHqDcSezRcvtGlU3Ztt5XCcjkTZfwbfbqg9vA8QvZTWhvU2sEN8PiUVyXQoe8ogRYwUsjIiFMmyt6yhfZDscHYeCE0kAIIfdHwy7EzytF"/>
+</div>
+<p class="font-body-base font-medium text-on-surface-variant">Speed Demon</p>
+<p class="font-body-sm text-outline text-center">Complete in under 15m</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Action Buttons -->
+<div class="mt-lg flex flex-col sm:flex-row gap-md items-center justify-center">
+<button class="w-full sm:w-auto px-10 py-4 rounded-full border-2 border-primary text-primary font-bold font-headline-md hover:bg-primary-container/5 active:scale-95 transition-all">
+                Review Answers
+            </button>
+<button class="w-full sm:w-auto px-10 py-4 rounded-full bg-primary-container text-white font-bold font-headline-md shadow-lg shadow-primary-container/30 hover:bg-primary active:scale-95 transition-all">
+                Back to Dashboard
+            </button>
+</div>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 w-full z-50 flex justify-around items-center px-4 py-3 bg-white/90 dark:bg-gray-900/90 backdrop-blur-md border-t border-gray-100 dark:border-gray-800 shadow-[0px_-10px_30px_rgba(37,99,235,0.08)] rounded-t-2xl">
+<a class="flex flex-col items-center justify-center text-gray-400 dark:text-gray-500 hover:text-blue-500 dark:hover:text-blue-300 active:scale-90 transition-all duration-150" href="#">
+<span class="material-symbols-outlined" data-icon="home_app_logo">home_app_logo</span>
+<span class="font-['Lexend'] text-[11px] font-medium">Home</span>
+</a>
+<a class="flex flex-col items-center justify-center bg-blue-50 dark:bg-blue-900/30 text-blue-600 dark:text-blue-400 rounded-xl px-3 py-1 active:scale-90 transition-all duration-150" href="#">
+<span class="material-symbols-outlined" data-icon="auto_stories" style="font-variation-settings: 'FILL' 1;">auto_stories</span>
+<span class="font-['Lexend'] text-[11px] font-bold">Courses</span>
+</a>
+<a class="flex flex-col items-center justify-center text-gray-400 dark:text-gray-500 hover:text-blue-500 dark:hover:text-blue-300 active:scale-90 transition-all duration-150" href="#">
+<span class="material-symbols-outlined" data-icon="local_library">local_library</span>
+<span class="font-['Lexend'] text-[11px] font-medium">Library</span>
+</a>
+<a class="flex flex-col items-center justify-center text-gray-400 dark:text-gray-500 hover:text-blue-500 dark:hover:text-blue-300 active:scale-90 transition-all duration-150" href="#">
+<span class="material-symbols-outlined" data-icon="person">person</span>
+<span class="font-['Lexend'] text-[11px] font-medium">Profile</span>
+</a>
+</nav>
+</body></html>
